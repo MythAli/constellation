@@ -6,6 +6,7 @@ const { executeTransaction } = require("../../db/main.js");
 
 // HELPERS
 const errorHandler = require("../../helpers/errorHandler.js"); // For handling return errors
+const { uploadLogo } = require("../../middleware/cloudinaryConfig.js"); // For storing the club's logo
 
 // MAIN HANDLER
 const editClubHandler = async (req, res) => {
@@ -68,9 +69,7 @@ const editClubHandler = async (req, res) => {
         throw validationError;
       }
 
-      // If a new file was uploaded via multer, use req.file.path (The Cloudinary URL).
-      // Otherwise, keep the one currently stored in the database.
-      finalLogoUrl = req.file ? req.file.path : checkRes.rows[0].logo_url;
+      finalLogoUrl = checkRes.rows[0].logo_url; // Keep the logo currently stored in the database
 
       // Update club data Query
       const updateClubQuery = `
@@ -157,6 +156,15 @@ const editClubHandler = async (req, res) => {
           await client.query(mappingQuery, [clubId, tagName.trim()]);
         }
       }
+
+      // If a new logo was sent, and everything is valid, store it in Cloudinary and save the link it creates
+      if (req.file) {
+        finalLogoUrl = await uploadLogo(req.file);
+        await client.query("UPDATE clubs SET logo_url = $1 WHERE id = $2", [
+          finalLogoUrl,
+          clubId,
+        ]);
+      }
     });
 
     // If all succeeds
@@ -204,7 +212,7 @@ const validateClubData = (data) => {
     errors.push("Please enter a valid email address.");
 
   // Social media URLs validation (if they aren't empty because they are not required)
-  const urlRegex = /^(https?:\/\/)?([\da-z.-]+)\.([a-z.]{2,6})([/\w .-]*)*\/?$/;
+  const urlRegex = /^(https?:\/\/)?([\da-z.-]+)\.([a-z.]{2,6})[/\w .-]*$/;
   const socials = [
     ["instagram_url", instagram_url],
     ["website_url", website_url],

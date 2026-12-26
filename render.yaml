@@ -1,0 +1,52 @@
+# Hosting settings for Render (https://render.com/docs/blueprint-spec). Both services use the free plan.
+# The secrets are not stored here: "sync: false" makes Render ask for them once, and keep them private.
+services:
+  # BACKEND
+  - type: web
+    name: constellation-utd-api
+    runtime: node
+    plan: free
+    region: ohio
+    rootDir: backend
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: "22"
+      - key: DEMO_MODE
+        value: "true"
+      - key: FRONTEND_URL
+        value: https://constellation-utd.onrender.com
+      - key: ACCESS_TOKEN_SECRET
+        generateValue: true
+      - key: REFRESH_TOKEN_SECRET
+        generateValue: true
+      - key: DATABASE_URL
+        sync: false
+      - key: CLOUDINARY_CLOUD_NAME
+        sync: false
+      - key: CLOUDINARY_API_KEY
+        sync: false
+      - key: CLOUDINARY_API_SECRET
+        sync: false
+
+  # FRONTEND
+  - type: web
+    name: constellation-utd
+    runtime: static
+    rootDir: frontend
+    buildCommand: npm install && npm run build
+    staticPublishPath: ./build
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: REACT_APP_API_URL
+        value: https://constellation-utd-api.onrender.com
+    # Send every URL to "index.html", so React Router can open the right page
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html

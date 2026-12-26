@@ -7,9 +7,9 @@ module.exports = errorHandler = (res, error) => {
   const yellow = "\x1b[33m";
   const reset = "\x1b[0m";
 
-  // If query fails
-  if (error.statusCode === 500) {
-    console.error(red + "Internal Server Error" + reset);
+  // If query fails, or the database can't be reached ("syscall" is only set on connection errors)
+  if (error.statusCode === 500 || error.syscall) {
+    console.error(red + "Internal Server Error: " + error.message + reset);
 
     // Return 500 (Internal Server Error) status code
     return res.status(500).json({

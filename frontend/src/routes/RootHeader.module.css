@@ -4,3 +4,11 @@
   pointer-events: none; /* Prevents users from clicking things while loading */
   transition: filter 0.3s ease;
 }
+
+.demo_note {
+  max-width: 50rem;
+  margin: 4rem auto 2rem;
+  padding: 0 1rem;
+  font-size: 0.9rem;
+  text-align: center;
+}

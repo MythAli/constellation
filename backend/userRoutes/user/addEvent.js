@@ -19,11 +19,11 @@ const addEventHandler = async (req, res) => {
     description = "",
   } = req.body; // Extract data from request body
 
-  // Verify ownership by checking if this user owns the club they are posting for
-  const ownershipQuery = `SELECT id FROM clubs WHERE id = $1 AND owner_id = $2`;
-  const ownershipResult = await dbQuery(ownershipQuery, [club_id, userId]);
-
   try {
+    // Verify ownership by checking if this user owns the club they are posting for
+    const ownershipQuery = `SELECT id FROM clubs WHERE id = $1 AND owner_id = $2`;
+    const ownershipResult = await dbQuery(ownershipQuery, [club_id, userId]);
+
     // If the DB query returns empty, the request sender does not own the Club
     if (ownershipResult.rows.length === 0) {
       const accessError = new Error(

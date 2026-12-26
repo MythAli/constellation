@@ -10,6 +10,7 @@ This helper file has the setup required to handle backend private requests. It i
 */
 
 import axios from "axios";
+import { API_URL } from "./config";
 
 // Create a placeholder object to hold the loader controls
 let loaderControls = {
@@ -25,7 +26,7 @@ export const injectLoader = (show, hide) => {
 
 // Set the base of every backend request
 const api = axios.create({
-  baseURL: "http://localhost:8080/api", // The backend URL
+  baseURL: `${API_URL}/api`, // The backend URL
 });
 
 // Automatically add the Access Token to every request
@@ -66,7 +67,7 @@ api.interceptors.response.use(
         const refreshToken = localStorage.getItem("refreshToken");
 
         // Call backend refresh endpoint
-        const res = await axios.post("http://localhost:8080/api/user/refresh", {
+        const res = await axios.post(`${API_URL}/api/user/refresh`, {
           token: refreshToken,
         });
         if (res.status === 200) {

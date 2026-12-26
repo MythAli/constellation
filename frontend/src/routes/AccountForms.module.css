@@ -45,6 +45,12 @@
   color: rgb(169, 144, 251);
 }
 
+.forms .login_form .demo_login {
+  margin-top: 1.5rem;
+  font-size: 1rem;
+  text-align: center;
+}
+
 .forms .login_form .input_div {
   display: flex;
   align-items: center;

@@ -1,6 +1,9 @@
 // LIBRARY IMPORTS
 import axios from "axios";
 
+// HELPERS IMPORTS
+import { API_URL } from "./config";
+
 // Create a placeholder object to hold the loader controls
 let loaderControls = {
   show: () => {},
@@ -9,7 +12,7 @@ let loaderControls = {
 
 // Set the base of every backend request
 const publicApi = axios.create({
-  baseURL: "http://localhost:8080/clubs",
+  baseURL: `${API_URL}/clubs`,
 });
 
 // Add the loader interceptors to publicApi

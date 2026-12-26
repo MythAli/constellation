@@ -23,6 +23,7 @@ import StudentSignUpForm from "../components/StudentSignUpForm.jsx";
 
 // HELPERS IMPORTS
 import api from "../utils/api.js";
+import { IS_DEMO } from "../utils/config.js";
 
 // CSS IMPORTS
 import classes from "./AccountForms.module.css";
@@ -104,6 +105,18 @@ const AccountForms = () => {
 
         {/* Changes the icon depending on user type */}
         <Icon isStudentMode={isStudentMode} />
+
+        {/* The hosted demo shows an account that anyone can use */}
+        {IS_DEMO && (
+          <p className={classes.demo_login}>
+            Demo account:{" "}
+            {isStudentMode
+              ? "james.smith61@utdallas.edu"
+              : "the.dialogue.society@utdallas.edu"}
+            <br />
+            Password: {isStudentMode ? "password12345" : "Password123!"}
+          </p>
+        )}
 
         <div className={classes.input_div}>
           <label htmlFor="email">Email</label>

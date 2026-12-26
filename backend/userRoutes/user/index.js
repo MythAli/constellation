@@ -33,16 +33,26 @@ const matchEventsHandler = require("./matchEvents.js");
 
 // MIDDLEWARE AND HELPER IMPORTS
 const authenticateToken = require("../../middleware/authenticateToken.js");
-const upload = require("../../middleware/cloudinaryConfig.js");
+const { upload } = require("../../middleware/cloudinaryConfig.js");
+const {
+  loginLimiter,
+  registerLimiter,
+  uploadLimiter,
+} = require("../../middleware/rateLimits.js");
 const { UserType } = require("../../helpers/constants.js");
 
 // ASSIGNING ROUTES TO THEIR SPECIFIED TASK HANDLER FUNCTION
-userRoutes.post("/login", loginHandler);
+userRoutes.post("/login", loginLimiter, loginHandler);
 
-// Attaching upload middlware to provide the register hanlder function with the URL of the image uploaded to Cloudinary
 userRoutes.post("/refresh", refreshHandler);
 
-userRoutes.post("/register", upload.single("logo_url"), registerHandler);
+// Attaching upload middleware to provide the register handler function with the club's logo file
+userRoutes.post(
+  "/register",
+  registerLimiter,
+  upload.single("logo_url"),
+  registerHandler,
+);
 
 userRoutes.get(
   "/verify",
@@ -83,6 +93,7 @@ userRoutes.get(
 userRoutes.put(
   "/club",
   authenticateToken([UserType.CLUB]), // Private access to club users
+  uploadLimiter,
   upload.single("logo_url"),
   editClubHandler,
 );

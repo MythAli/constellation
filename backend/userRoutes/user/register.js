@@ -11,6 +11,7 @@ const { dbQuery, executeTransaction } = require("../../db/main.js");
 const { generateLogInData } = require("./helpers/generateLogInData.js");
 const { UserType } = require("../../helpers/constants.js");
 const errorHandler = require("../../helpers/errorHandler.js"); // For handling return errors
+const { uploadLogo } = require("../../middleware/cloudinaryConfig.js"); // For storing the club's logo
 
 // MAIN HANDLER
 const registerHandler = async (req, res) => {
@@ -124,9 +125,6 @@ const registerHandler = async (req, res) => {
       //**************************************/
       // Create the Club User
       else if (userType === UserType.CLUB) {
-        // Collect Cloudinary created link for the uploaded image that is provided by the middleware function "upload"
-        const logo_url = (req.file && req.file.path) || "";
-
         // Clean about field
         let about = reqData.about || "";
         about = about.trim();
@@ -214,7 +212,7 @@ const registerHandler = async (req, res) => {
           [
             name,
             about,
-            logo_url,
+            "", // The logo's URL is added after everything else is validated
             contact_email,
             JSON.stringify(officers || []),
             instagram_url,
@@ -249,7 +247,7 @@ const registerHandler = async (req, res) => {
 
           // Fill array for invalid tags
           if (tagCheck.rows.length === 0) {
-            invalidTags.push(cleanTag);
+            invalidTags.push(tagName);
           }
         }
 
@@ -286,6 +284,13 @@ const registerHandler = async (req, res) => {
             [newClubId, tagName],
           );
         }
+
+        // Everything is valid, so store the logo in Cloudinary, and save the link it creates
+        const logo_url = await uploadLogo(req.file);
+        await client.query("UPDATE clubs SET logo_url = $1 WHERE id = $2", [
+          logo_url,
+          newClubId,
+        ]);
       }
 
       // Generate the response tokens and return them to store in "logInData"
@@ -368,7 +373,7 @@ const validateClubData = (data) => {
     errors.push('The "About" must be between 10 and 500 characters.');
 
   // Social media URLs validation (if they aren't empty because they are not required)
-  const urlRegex = /^(https?:\/\/)?([\da-z.-]+)\.([a-z.]{2,6})([/\w .-]*)*\/?$/;
+  const urlRegex = /^(https?:\/\/)?([\da-z.-]+)\.([a-z.]{2,6})[/\w .-]*$/;
   const socials = [
     ["twitter_url", twitter_url],
     ["website_url", website_url],
