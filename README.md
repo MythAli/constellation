@@ -7,6 +7,7 @@ This project is a full-stack web application designed for the UTD community. It 
 To run this project locally, you must have the following installed:
 
 1. **Node.js** (v16 or higher)
+2. A `backend/.env` file. Copy `backend/.env.example` to `backend/.env` and fill in your own PostgreSQL, Cloudinary, and token values.
 
 ## Node Setup (If you already have Node.js installed, skip this step)
 
@@ -151,7 +152,7 @@ Follow these steps to install Node.js
 
     - package-lock.json: An automatically generated file that records the exact version of every installed package to ensure the same dependency tree is built on every machine.
 
-    - .env: Stores sensitive environment variables such as database credentials, API keys, and JWT secrets.
+    - .env.example: A template for the ".env" file, which stores sensitive environment variables such as database credentials, API keys, and JWT secrets (Not included in the repository).
 
 **Root files (Path: /)**
 
