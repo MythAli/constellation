@@ -210,7 +210,7 @@ const ClubHome = () => {
 
     // Social media URLs validation (if they aren't empty becuase they are not required)
     const urlRegex =
-      /^(https?:\/\/)?([\da-z.-]+)\.([a-z.]{2,6})([/\w .-]*)*\/?$/;
+      /^(https?:\/\/)?([\da-z.-]+)\.([a-z.]{2,6})[/\w .-]*$/;
     const socials = [
       ["instagram_url", instagramURL],
       ["website_url", websiteURL],

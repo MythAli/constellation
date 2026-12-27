@@ -201,6 +201,10 @@ export const action = async ({ request }) => {
   }
 
   try {
+    // The date inputs use the user's own time zone, so convert to UTC time before sending to backend
+    postData.start_time = new Date(postData.start_time).toISOString();
+    postData.end_time = new Date(postData.end_time).toISOString();
+
     // Post an add event request to the backend
     const response = await api.post("/user/events/addEvent", postData);
 

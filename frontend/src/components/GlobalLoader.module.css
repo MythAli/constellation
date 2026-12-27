@@ -28,3 +28,15 @@
     transform: rotate(360deg);
   }
 }
+
+/* The first load has no page behind it, so it uses a light background, with room for a message */
+.start_up {
+  flex-direction: column;
+  gap: 2rem;
+  background-color: white;
+}
+
+.start_up .message {
+  color: black;
+  font-size: 1.1rem;
+}

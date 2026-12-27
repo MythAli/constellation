@@ -1,0 +1,3130 @@
+{
+  "students": [
+    {
+      "first_name": "James",
+      "last_name": "Smith",
+      "email": "james.smith61@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Mary",
+      "last_name": "Johnson",
+      "email": "mary.johnson37@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Robert",
+      "last_name": "Williams",
+      "email": "robert.williams63@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Patricia",
+      "last_name": "Brown",
+      "email": "patricia.brown85@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "John",
+      "last_name": "Jones",
+      "email": "john.jones69@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Jennifer",
+      "last_name": "Garcia",
+      "email": "jennifer.garcia34@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Michael",
+      "last_name": "Miller",
+      "email": "michael.miller50@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Linda",
+      "last_name": "Davis",
+      "email": "linda.davis54@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "David",
+      "last_name": "Rodriguez",
+      "email": "david.rodriguez54@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Elizabeth",
+      "last_name": "Martinez",
+      "email": "elizabeth.martinez91@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "William",
+      "last_name": "Hernandez",
+      "email": "william.hernandez20@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Barbara",
+      "last_name": "Lopez",
+      "email": "barbara.lopez44@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Richard",
+      "last_name": "Gonzalez",
+      "email": "richard.gonzalez79@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Susan",
+      "last_name": "Wilson",
+      "email": "susan.wilson25@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Joseph",
+      "last_name": "Anderson",
+      "email": "joseph.anderson56@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Jessica",
+      "last_name": "Thomas",
+      "email": "jessica.thomas93@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Thomas",
+      "last_name": "Taylor",
+      "email": "thomas.taylor12@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Sarah",
+      "last_name": "Moore",
+      "email": "sarah.moore68@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Christopher",
+      "last_name": "Jackson",
+      "email": "christopher.jackson34@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Karen",
+      "last_name": "Martin",
+      "email": "karen.martin74@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Charles",
+      "last_name": "Lee",
+      "email": "charles.lee98@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Lisa",
+      "last_name": "Perez",
+      "email": "lisa.perez54@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Matthew",
+      "last_name": "Thompson",
+      "email": "matthew.thompson45@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Nancy",
+      "last_name": "White",
+      "email": "nancy.white49@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Daniel",
+      "last_name": "Harris",
+      "email": "daniel.harris60@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Betty",
+      "last_name": "Sanchez",
+      "email": "betty.sanchez49@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Anthony",
+      "last_name": "Clark",
+      "email": "anthony.clark25@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Margaret",
+      "last_name": "Ramirez",
+      "email": "margaret.ramirez57@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Mark",
+      "last_name": "Lewis",
+      "email": "mark.lewis84@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Sandra",
+      "last_name": "Robinson",
+      "email": "sandra.robinson95@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Donald",
+      "last_name": "Walker",
+      "email": "donald.walker13@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Ashley",
+      "last_name": "Young",
+      "email": "ashley.young32@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Steven",
+      "last_name": "Allen",
+      "email": "steven.allen50@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Dorothy",
+      "last_name": "King",
+      "email": "dorothy.king70@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Paul",
+      "last_name": "Wright",
+      "email": "paul.wright70@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Kimberly",
+      "last_name": "Scott",
+      "email": "kimberly.scott67@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Andrew",
+      "last_name": "Torres",
+      "email": "andrew.torres17@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Emily",
+      "last_name": "Nguyen",
+      "email": "emily.nguyen87@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Joshua",
+      "last_name": "Hill",
+      "email": "joshua.hill90@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Donna",
+      "last_name": "Flores",
+      "email": "donna.flores66@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Kenneth",
+      "last_name": "Green",
+      "email": "kenneth.green87@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Michelle",
+      "last_name": "Adams",
+      "email": "michelle.adams87@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Kevin",
+      "last_name": "Nelson",
+      "email": "kevin.nelson71@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Carol",
+      "last_name": "Baker",
+      "email": "carol.baker30@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Brian",
+      "last_name": "Hall",
+      "email": "brian.hall22@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Amanda",
+      "last_name": "Rivera",
+      "email": "amanda.rivera86@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "George",
+      "last_name": "Campbell",
+      "email": "george.campbell18@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Melissa",
+      "last_name": "Mitchell",
+      "email": "melissa.mitchell46@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Timothy",
+      "last_name": "Carter",
+      "email": "timothy.carter32@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Deborah",
+      "last_name": "Roberts",
+      "email": "deborah.roberts49@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Ronald",
+      "last_name": "Gomez",
+      "email": "ronald.gomez47@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Stephanie",
+      "last_name": "Phillips",
+      "email": "stephanie.phillips57@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Edward",
+      "last_name": "Evans",
+      "email": "edward.evans29@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Rebecca",
+      "last_name": "Turner",
+      "email": "rebecca.turner96@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Jason",
+      "last_name": "Diaz",
+      "email": "jason.diaz72@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Sharon",
+      "last_name": "Parker",
+      "email": "sharon.parker97@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Jeffrey",
+      "last_name": "Cruz",
+      "email": "jeffrey.cruz83@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Laura",
+      "last_name": "Edwards",
+      "email": "laura.edwards10@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Ryan",
+      "last_name": "Collins",
+      "email": "ryan.collins97@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Cynthia",
+      "last_name": "Reyes",
+      "email": "cynthia.reyes53@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Jacob",
+      "last_name": "Stewart",
+      "email": "jacob.stewart71@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Kathleen",
+      "last_name": "Morris",
+      "email": "kathleen.morris99@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Gary",
+      "last_name": "Morales",
+      "email": "gary.morales36@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Amy",
+      "last_name": "Murphy",
+      "email": "amy.murphy94@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Nicholas",
+      "last_name": "Cook",
+      "email": "nicholas.cook41@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Shirley",
+      "last_name": "Rogers",
+      "email": "shirley.rogers38@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Eric",
+      "last_name": "Gutierrez",
+      "email": "eric.gutierrez11@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Angela",
+      "last_name": "Ortiz",
+      "email": "angela.ortiz91@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Jonathan",
+      "last_name": "Morgan",
+      "email": "jonathan.morgan98@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Anna",
+      "last_name": "Cooper",
+      "email": "anna.cooper47@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Stephen",
+      "last_name": "Peterson",
+      "email": "stephen.peterson62@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Brenda",
+      "last_name": "Bailey",
+      "email": "brenda.bailey83@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Larry",
+      "last_name": "Reed",
+      "email": "larry.reed18@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Pamela",
+      "last_name": "Kelly",
+      "email": "pamela.kelly14@utdallas.edu",
+      "password_raw": "password12345"
+    },
+    {
+      "first_name": "Justin",
+      "last_name": "Howard",
+      "email": "justin.howard47@utdallas.edu",
+      "password_raw": "password12345"
+    }
+  ],
+  "clubs": [
+    {
+      "id": 1,
+      "name": "The Dialogue Society",
+      "about": "The Dialogue Society is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/download/storage/v1/b/utdnebula_jupiter/o/4obGOZnLzG6j196LgaAO-profile?generation=1766205149081801&alt=media&v=1773000054869",
+      "contact_email": "thedialoguesociety@utdallas.edu",
+      "officers": ["Daniel Garcia", "Leo Thomas"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Discussion",
+        "Education",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/thedialoguesociety",
+      "website_url": "https://utdallas.presence.io/organization/thedialoguesociety",
+      "twitter_url": "https://x.com/thedialoguesociety"
+    },
+    {
+      "id": 2,
+      "name": "Comets AI Research (CAIR)",
+      "about": "Comets AI Research (CAIR) is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/utdnebula_jupiter/LQ5EU4mzmNxrm5ZqehBQ-profile?v=1769023836244",
+      "contact_email": "cometsairesearchcair@utdallas.edu",
+      "officers": ["Liam Hernandez", "Amara Thomas"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "AI",
+        "Culture",
+        "Education",
+        "Research",
+        "Science",
+        "Social"
+      ],
+      "instagram_url": "https://www.instagram.com/cometsairesearchcair",
+      "website_url": "https://utdallas.presence.io/organization/cometsairesearchcair",
+      "twitter_url": "https://x.com/cometsairesearchcair"
+    },
+    {
+      "id": 3,
+      "name": "Artificial Intelligence Society",
+      "about": "Artificial Intelligence Society is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/download/storage/v1/b/utdnebula_jupiter/o/654d35edbfe4308bcdfc3ffa-profile?generation=1768241374898141&alt=media&v=1771292669965",
+      "contact_email": "artificialintelligencesociety@utdallas.edu",
+      "officers": ["Liam Okonkwo", "Ethan Taylor", "Chen Das"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "AI",
+        "Culture",
+        "Education",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/artificialintelligencesociety",
+      "website_url": "https://utdallas.presence.io/organization/artificialintelligencesociety",
+      "twitter_url": "https://x.com/artificialintelligencesociety"
+    },
+    {
+      "id": 4,
+      "name": "Baking for a Cause",
+      "about": "Baking for a Cause is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/download/storage/v1/b/utdnebula_jupiter/o/654d35efbfe4308bcdfc4015-profile.png?generation=1753144520918098&alt=media",
+      "contact_email": "bakingforacause@utdallas.edu",
+      "officers": [
+        "Daniel Tanaka",
+        "Mia Sato",
+        "Liam Rodriguez",
+        "David Okonkwo"
+      ],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Baking",
+        "Culture",
+        "Education",
+        "Service",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/bakingforacause",
+      "website_url": "https://utdallas.presence.io/organization/bakingforacause",
+      "twitter_url": "https://x.com/bakingforacause"
+    },
+    {
+      "id": 5,
+      "name": "Asian Student Organization",
+      "about": "Asian Student Organization is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/download/storage/v1/b/utdnebula_jupiter/o/654d35edbfe4308bcdfc4001-profile.png?generation=1753144522080692&alt=media",
+      "contact_email": "asianstudentorganization@utdallas.edu",
+      "officers": ["Aisha Kim", "Liam Ali", "Sofia Rodriguez"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/asianstudentorganization",
+      "website_url": "https://utdallas.presence.io/organization/asianstudentorganization",
+      "twitter_url": "https://x.com/asianstudentorganization"
+    },
+    {
+      "id": 6,
+      "name": "Board Gaming Club",
+      "about": "Board Gaming Club is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/download/storage/v1/b/utdnebula_jupiter/o/654d35f2bfe4308bcdfc4029-profile.png?generation=1753144521543076&alt=media&v=1765759972471",
+      "contact_email": "boardgamingclub@utdallas.edu",
+      "officers": ["Noah Hernandez", "Isabella Okonkwo"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Esports",
+        "Gaming",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/boardgamingclub",
+      "website_url": "https://utdallas.presence.io/organization/boardgamingclub",
+      "twitter_url": "https://x.com/boardgamingclub"
+    },
+    {
+      "id": 7,
+      "name": "BrainHealth Champions",
+      "about": "BrainHealth Champions is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/utdnebula_jupiter/dHxDfTnNsm2lAnBamVTH-profile?v=1770324401711",
+      "contact_email": "brainhealthchampions@utdallas.edu",
+      "officers": ["Arjun Chen", "Ethan Chen", "Sarah Miller"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/brainhealthchampions",
+      "website_url": "https://utdallas.presence.io/organization/brainhealthchampions",
+      "twitter_url": "https://x.com/brainhealthchampions"
+    },
+    {
+      "id": 8,
+      "name": "Ascend UTD",
+      "about": "Ascend UTD is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/utdnebula_jupiter/654d35edbfe4308bcdfc3ffe-profile?v=1770610753055",
+      "contact_email": "ascendutd@utdallas.edu",
+      "officers": ["Liam Chen", "Priya Tanaka", "Isabella Gomez", "Ethan Lee"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/ascendutd",
+      "website_url": "https://utdallas.presence.io/organization/ascendutd",
+      "twitter_url": "https://x.com/ascendutd"
+    },
+    {
+      "id": 9,
+      "name": "Coalition of Psychology/Psi Chi",
+      "about": "Coalition of Psychology/Psi Chi is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/download/storage/v1/b/utdnebula_jupiter/o/654d35f6bfe4308bcdfc4047-profile?generation=1768191348326839&alt=media&v=1774294813146",
+      "contact_email": "coalitionofpsychologypsichi@utdallas.edu",
+      "officers": ["Chloe Muller", "Leo Ali", "Isabella Taylor", "Chen Gomez"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Psychology",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/coalitionofpsychologypsichi",
+      "website_url": "https://utdallas.presence.io/organization/coalitionofpsychologypsichi",
+      "twitter_url": "https://x.com/coalitionofpsychologypsichi"
+    },
+    {
+      "id": 10,
+      "name": "Novis A Cappella",
+      "about": "Novis A Cappella is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/download/storage/v1/b/utdnebula_jupiter/o/654d3620bfe4308bcdfc414b-profile?generation=1765822059234109&alt=media&v=1765822073281",
+      "contact_email": "novisacappella@utdallas.edu",
+      "officers": [
+        "Isabella Smith",
+        "Arjun Lee",
+        "Isabella Das",
+        "Maya Okonkwo"
+      ],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/novisacappella",
+      "website_url": "https://utdallas.presence.io/organization/novisacappella",
+      "twitter_url": "https://x.com/novisacappella"
+    },
+    {
+      "id": 11,
+      "name": "Dallas Formula Racing",
+      "about": "Dallas Formula Racing is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/download/storage/v1/b/utdnebula_jupiter/o/654d35fdbfe4308bcdfc4075-profile?generation=1768072657787235&alt=media&v=1771372521867",
+      "contact_email": "dallasformularacing@utdallas.edu",
+      "officers": ["Gabriel Anderson", "Maya Hernandez"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Racing",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/dallasformularacing",
+      "website_url": "https://utdallas.presence.io/organization/dallasformularacing",
+      "twitter_url": "https://x.com/dallasformularacing"
+    },
+    {
+      "id": 12,
+      "name": "Agaram Tamil Student Organization",
+      "about": "Agaram Tamil Student Organization is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/download/storage/v1/b/utdnebula_jupiter/o/654d35e4bfe4308bcdfc3fc4-profile.png?generation=1753144520978396&alt=media&v=1768320128495",
+      "contact_email": "agaramtamilstudentorganization@utdallas.edu",
+      "officers": ["Marcus Muller", "Gabriel Rodriguez", "Sofia Smith"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/agaramtamilstudentorganization",
+      "website_url": "https://utdallas.presence.io/organization/agaramtamilstudentorganization",
+      "twitter_url": "https://x.com/agaramtamilstudentorganization"
+    },
+    {
+      "id": 13,
+      "name": "Books Bevs",
+      "about": "Books Bevs is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/download/storage/v1/b/utdnebula_jupiter/o/654d35f2bfe4308bcdfc402a-profile.png?generation=1753144522962531&alt=media",
+      "contact_email": "booksbevs@utdallas.edu",
+      "officers": [
+        "Noah Smith",
+        "Zoe Brown",
+        "David Anderson",
+        "Emma Anderson"
+      ],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/booksbevs",
+      "website_url": "https://utdallas.presence.io/organization/booksbevs",
+      "twitter_url": "https://x.com/booksbevs"
+    },
+    {
+      "id": 14,
+      "name": "Crissa's Community Outreach",
+      "about": "Crissa's Community Outreach is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/download/storage/v1/b/utdnebula_jupiter/o/654d35fdbfe4308bcdfc4071-profile?generation=1767891974891283&alt=media&v=1768347335877",
+      "contact_email": "crissascommunityoutreach@utdallas.edu",
+      "officers": ["Omar Okonkwo", "Ethan Lee"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/crissascommunityoutreach",
+      "website_url": "https://utdallas.presence.io/organization/crissascommunityoutreach",
+      "twitter_url": "https://x.com/crissascommunityoutreach"
+    },
+    {
+      "id": 15,
+      "name": "Neuroden",
+      "about": "Neuroden is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/utdnebula_jupiter/o75-bVPmuPk8eTGbbTB9-profile?v=1768794351864",
+      "contact_email": "neuroden@utdallas.edu",
+      "officers": ["Gabriel Gomez", "Yuki Das", "Sarah Gomez", "Noah Taylor"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/neuroden",
+      "website_url": "https://utdallas.presence.io/organization/neuroden",
+      "twitter_url": "https://x.com/neuroden"
+    },
+    {
+      "id": 16,
+      "name": "Pre-Physician Assistant Society",
+      "about": "Pre-Physician Assistant Society is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/utdnebula_jupiter/654d3626bfe4308bcdfc4179-profile?v=1768877700489",
+      "contact_email": "prephysicianassistantsociety@utdallas.edu",
+      "officers": ["Priya Wang", "Priya Taylor", "Maya Tanaka"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/prephysicianassistantsociety",
+      "website_url": "https://utdallas.presence.io/organization/prephysicianassistantsociety",
+      "twitter_url": "https://x.com/prephysicianassistantsociety"
+    },
+    {
+      "id": 17,
+      "name": "Roundnet at UT Dallas (RN@UTD)",
+      "about": "Roundnet at UT Dallas (RN@UTD) is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/download/storage/v1/b/utdnebula_jupiter/o/654d3629bfe4308bcdfc4196-profile?generation=1767552926589719&alt=media&v=1768722663985",
+      "contact_email": "roundnetatutdallasrnutd@utdallas.edu",
+      "officers": ["Daniel Lee", "Daniel Lopez"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/roundnetatutdallasrnutd",
+      "website_url": "https://utdallas.presence.io/organization/roundnetatutdallasrnutd",
+      "twitter_url": "https://x.com/roundnetatutdallasrnutd"
+    },
+    {
+      "id": 18,
+      "name": "Service-dogs In Training (SIT)",
+      "about": "Service-dogs In Training (SIT) is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/download/storage/v1/b/utdnebula_jupiter/o/654d362bbfe4308bcdfc419e-profile.png?generation=1753144497784346&alt=media&v=1765762487370",
+      "contact_email": "servicedogsintrainingsit@utdallas.edu",
+      "officers": [
+        "Daniel Chen",
+        "Omar Johnson",
+        "Chloe Lopez",
+        "Chloe Miller"
+      ],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Machine Learning",
+        "Service",
+        "Skill",
+        "Social"
+      ],
+      "instagram_url": "https://www.instagram.com/servicedogsintrainingsit",
+      "website_url": "https://utdallas.presence.io/organization/servicedogsintrainingsit",
+      "twitter_url": "https://x.com/servicedogsintrainingsit"
+    },
+    {
+      "id": 19,
+      "name": "Student Union and Activities Advisory Board (SUAAB)",
+      "about": "Student Union and Activities Advisory Board (SUAAB) is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/download/storage/v1/b/utdnebula_jupiter/o/AwWdv8XAQE8PW2mXNZFr-profile?generation=1767653507873015&alt=media&v=1767653638747",
+      "contact_email": "studentunionandactivitiesadvisoryboardsuaab@utdallas.edu",
+      "officers": ["Kevin Williams", "Isabella Brown", "Zoe Patel"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/studentunionandactivitiesadvisoryboardsuaab",
+      "website_url": "https://utdallas.presence.io/organization/studentunionandactivitiesadvisoryboardsuaab",
+      "twitter_url": "https://x.com/studentunionandactivitiesadvisoryboardsuaab"
+    },
+    {
+      "id": 20,
+      "name": "Women Pursuing Law",
+      "about": "Women Pursuing Law is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/utdnebula_jupiter/654d3640bfe4308bcdfc423b-profile?v=1768966617582",
+      "contact_email": "womenpursuinglaw@utdallas.edu",
+      "officers": ["Marcus Wang", "Arjun Miller", "Chloe Das", "Mia Patel"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Inclusion",
+        "Law",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/womenpursuinglaw",
+      "website_url": "https://utdallas.presence.io/organization/womenpursuinglaw",
+      "twitter_url": "https://x.com/womenpursuinglaw"
+    },
+    {
+      "id": 21,
+      "name": "200PERCENT",
+      "about": "200PERCENT is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/download/storage/v1/b/utdnebula_jupiter/o/654d35e4bfe4308bcdfc3fba-profile.png?generation=1753144521563194&alt=media&v=1771369138819",
+      "contact_email": "200percent@utdallas.edu",
+      "officers": ["Sofia Kim", "Sarah Williams"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/200percent",
+      "website_url": "https://utdallas.presence.io/organization/200percent",
+      "twitter_url": "https://x.com/200percent"
+    },
+    {
+      "id": 22,
+      "name": "Alpha Epsilon Delta",
+      "about": "Alpha Epsilon Delta is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/download/storage/v1/b/utdnebula_jupiter/o/654d35e7bfe4308bcdfc3fcb-profile?generation=1767621703613695&alt=media&v=1768441066468",
+      "contact_email": "alphaepsilondelta@utdallas.edu",
+      "officers": ["Emma Nguyen", "Emma Patel"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Fraternity",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/alphaepsilondelta",
+      "website_url": "https://utdallas.presence.io/organization/alphaepsilondelta",
+      "twitter_url": "https://x.com/alphaepsilondelta"
+    },
+    {
+      "id": 23,
+      "name": "American Institute of Aeronautics and Astronautics UTD",
+      "about": "American Institute of Aeronautics and Astronautics UTD is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/utdnebula_jupiter/654d35eabfe4308bcdfc3fe2-profile?v=1770656181759",
+      "contact_email": "americaninstituteofaeronauticsandastronauticsutd@utdallas.edu",
+      "officers": ["David Chen", "Marcus Smith"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/americaninstituteofaeronauticsandastronauticsutd",
+      "website_url": "https://utdallas.presence.io/organization/americaninstituteofaeronauticsandastronauticsutd",
+      "twitter_url": "https://x.com/americaninstituteofaeronauticsandastronauticsutd"
+    },
+    {
+      "id": 24,
+      "name": "Artists in Medicine",
+      "about": "Artists in Medicine is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/utdnebula_jupiter/M9ThmGCpggB2Xs2KoFrs-profile?v=1768926998904",
+      "contact_email": "artistsinmedicine@utdallas.edu",
+      "officers": [
+        "Yuki Hernandez",
+        "Chloe Lopez",
+        "Kevin Tanaka",
+        "Isabella Chen"
+      ],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Medicine",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/artistsinmedicine",
+      "website_url": "https://utdallas.presence.io/organization/artistsinmedicine",
+      "twitter_url": "https://x.com/artistsinmedicine"
+    },
+    {
+      "id": 25,
+      "name": "Association for Information Systems",
+      "about": "Association for Information Systems is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/utdnebula_jupiter/654d35eebfe4308bcdfc4006-profile?v=1770930340211",
+      "contact_email": "associationforinformationsystems@utdallas.edu",
+      "officers": ["Ethan Kim", "Arjun Anderson", "Omar Sato", "Noah Taylor"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Information Systems",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/associationforinformationsystems",
+      "website_url": "https://utdallas.presence.io/organization/associationforinformationsystems",
+      "twitter_url": "https://x.com/associationforinformationsystems"
+    },
+    {
+      "id": 26,
+      "name": "Association of Digital Music Creators",
+      "about": "Association of Digital Music Creators is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/download/storage/v1/b/utdnebula_jupiter/o/654d35eebfe4308bcdfc4008-profile.png?generation=1753144519842427&alt=media",
+      "contact_email": "associationofdigitalmusiccreators@utdallas.edu",
+      "officers": ["Gabriel Anderson", "Amara Kim", "Yuki Lopez"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Music",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/associationofdigitalmusiccreators",
+      "website_url": "https://utdallas.presence.io/organization/associationofdigitalmusiccreators",
+      "twitter_url": "https://x.com/associationofdigitalmusiccreators"
+    },
+    {
+      "id": 27,
+      "name": "Association of Energy Engineers",
+      "about": "Association of Energy Engineers is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/download/storage/v1/b/utdnebula_jupiter/o/654d35eebfe4308bcdfc4009-profile.png?generation=1753144521140196&alt=media",
+      "contact_email": "associationofenergyengineers@utdallas.edu",
+      "officers": ["Gabriel Patel", "Omar Taylor", "Maya Ali", "Maya Nguyen"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Energy",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/associationofenergyengineers",
+      "website_url": "https://utdallas.presence.io/organization/associationofenergyengineers",
+      "twitter_url": "https://x.com/associationofenergyengineers"
+    },
+    {
+      "id": 28,
+      "name": "Care Crafts Project at UTD",
+      "about": "Care Crafts Project at UTD is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/download/storage/v1/b/utdnebula_jupiter/o/6qGFBZyCfaJ069SKK0gL-profile?generation=1767909628948320&alt=media&v=1767909630448",
+      "contact_email": "carecraftsprojectatutd@utdallas.edu",
+      "officers": [
+        "Marcus Thomas",
+        "Aisha Ali",
+        "Isabella Hernandez",
+        "Liam Rodriguez"
+      ],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/carecraftsprojectatutd",
+      "website_url": "https://utdallas.presence.io/organization/carecraftsprojectatutd",
+      "twitter_url": "https://x.com/carecraftsprojectatutd"
+    },
+    {
+      "id": 29,
+      "name": "Comet Robotics at UT Dallas",
+      "about": "Comet Robotics at UT Dallas is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/utdnebula_jupiter/654d35f8bfe4308bcdfc405b-profile?v=1769603385898",
+      "contact_email": "cometroboticsatutdallas@utdallas.edu",
+      "officers": ["Noah Brown", "Aisha Anderson", "Ethan Nguyen"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Hardware",
+        "Robotics",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/cometroboticsatutdallas",
+      "website_url": "https://utdallas.presence.io/organization/cometroboticsatutdallas",
+      "twitter_url": "https://x.com/cometroboticsatutdallas"
+    },
+    {
+      "id": 30,
+      "name": "Contra Corners",
+      "about": "Contra Corners is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/download/storage/v1/b/utdnebula_jupiter/o/654d35fcbfe4308bcdfc406d-profile.png?generation=1753144520888779&alt=media&v=1768694430765",
+      "contact_email": "contracorners@utdallas.edu",
+      "officers": ["David Tanaka", "Kevin Williams", "Amara Garcia"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/contracorners",
+      "website_url": "https://utdallas.presence.io/organization/contracorners",
+      "twitter_url": "https://x.com/contracorners"
+    },
+    {
+      "id": 31,
+      "name": "Developer Student Club",
+      "about": "Developer Student Club is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/download/storage/v1/b/utdnebula_jupiter/o/654d3600bfe4308bcdfc4089-profile?generation=1768158005305021&alt=media&v=1768158005677",
+      "contact_email": "developerstudentclub@utdallas.edu",
+      "officers": ["Chloe Chen", "Ethan Muller", "Chloe Gomez", "Priya Kim"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/developerstudentclub",
+      "website_url": "https://utdallas.presence.io/organization/developerstudentclub",
+      "twitter_url": "https://x.com/developerstudentclub"
+    },
+    {
+      "id": 32,
+      "name": "Filipino Student Association",
+      "about": "Filipino Student Association is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/download/storage/v1/b/utdnebula_jupiter/o/654d3604bfe4308bcdfc409c-profile.png?generation=1753144528597373&alt=media&v=1769117241391",
+      "contact_email": "filipinostudentassociation@utdallas.edu",
+      "officers": ["Chloe Miller", "Kevin Brown", "Elena Rodriguez"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/filipinostudentassociation",
+      "website_url": "https://utdallas.presence.io/organization/filipinostudentassociation",
+      "twitter_url": "https://x.com/filipinostudentassociation"
+    },
+    {
+      "id": 33,
+      "name": "FinTech UTD",
+      "about": "FinTech UTD is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/download/storage/v1/b/utdnebula_jupiter/o/654d3605bfe4308bcdfc40a2-profile?generation=1768271268766406&alt=media&v=1768271474793",
+      "contact_email": "fintechutd@utdallas.edu",
+      "officers": ["Kevin Patel", "Emma Sato"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/fintechutd",
+      "website_url": "https://utdallas.presence.io/organization/fintechutd",
+      "twitter_url": "https://x.com/fintechutd"
+    },
+    {
+      "id": 34,
+      "name": "Indian Students Association",
+      "about": "Indian Students Association is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/download/storage/v1/b/utdnebula_jupiter/o/654d3610bfe4308bcdfc40e4-profile.png?generation=1753144522815041&alt=media&v=1765761187479",
+      "contact_email": "indianstudentsassociation@utdallas.edu",
+      "officers": ["Aisha Hernandez", "Noah Williams", "Daniel Miller"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/indianstudentsassociation",
+      "website_url": "https://utdallas.presence.io/organization/indianstudentsassociation",
+      "twitter_url": "https://x.com/indianstudentsassociation"
+    },
+    {
+      "id": 35,
+      "name": "Marathi Mitra Mandal",
+      "about": "Marathi Mitra Mandal is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/utdnebula_jupiter/n-3SkaiIn7_CHy1cUfwq-profile?v=1772065066864",
+      "contact_email": "marathimitramandal@utdallas.edu",
+      "officers": ["Chloe Williams", "Gabriel Patel"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/marathimitramandal",
+      "website_url": "https://utdallas.presence.io/organization/marathimitramandal",
+      "twitter_url": "https://x.com/marathimitramandal"
+    },
+    {
+      "id": 36,
+      "name": "Muslim Student Association",
+      "about": "Muslim Student Association is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/download/storage/v1/b/utdnebula_jupiter/o/654d361ebfe4308bcdfc413a-profile.png?generation=1753144523519847&alt=media",
+      "contact_email": "muslimstudentassociation@utdallas.edu",
+      "officers": ["Daniel Brown", "Yuki Taylor", "Leo Wang"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/muslimstudentassociation",
+      "website_url": "https://utdallas.presence.io/organization/muslimstudentassociation",
+      "twitter_url": "https://x.com/muslimstudentassociation"
+    },
+    {
+      "id": 37,
+      "name": "Real Estate Club at UTD",
+      "about": "Real Estate Club at UTD is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/download/storage/v1/b/utdnebula_jupiter/o/654d3628bfe4308bcdfc418c-profile.png?generation=1753144521140812&alt=media&v=1765909738894",
+      "contact_email": "realestateclubatutd@utdallas.edu",
+      "officers": ["Marcus Thomas", "Kevin Rodriguez"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/realestateclubatutd",
+      "website_url": "https://utdallas.presence.io/organization/realestateclubatutd",
+      "twitter_url": "https://x.com/realestateclubatutd"
+    },
+    {
+      "id": 38,
+      "name": "Seirruf at UTD",
+      "about": "Seirruf at UTD is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/utdnebula_jupiter/IljG47ZOp_3OAasTP4Il-profile?v=1769130412574",
+      "contact_email": "seirrufatutd@utdallas.edu",
+      "officers": ["Sofia Kim", "Marcus Johnson", "Isabella Gomez"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/seirrufatutd",
+      "website_url": "https://utdallas.presence.io/organization/seirrufatutd",
+      "twitter_url": "https://x.com/seirrufatutd"
+    },
+    {
+      "id": 39,
+      "name": "Settlers of Catan Club at The University of Texas at Dallas",
+      "about": "Settlers of Catan Club at The University of Texas at Dallas is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/download/storage/v1/b/utdnebula_jupiter/o/tcIe4zWxnYb3eQ-VOBry-profile?generation=1765759474043462&alt=media&v=1765759729012",
+      "contact_email": "settlersofcatanclubattheuniversityoftexasatdallas@utdallas.edu",
+      "officers": ["Priya Smith", "Priya Rodriguez"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/settlersofcatanclubattheuniversityoftexasatdallas",
+      "website_url": "https://utdallas.presence.io/organization/settlersofcatanclubattheuniversityoftexasatdallas",
+      "twitter_url": "https://x.com/settlersofcatanclubattheuniversityoftexasatdallas"
+    },
+    {
+      "id": 40,
+      "name": "Stop Pretending You Can't Dance",
+      "about": "Stop Pretending You Can't Dance is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/download/storage/v1/b/utdnebula_jupiter/o/654d3631bfe4308bcdfc41c5-profile?generation=1767758615362464&alt=media&v=1772118640719",
+      "contact_email": "stoppretendingyoucantdance@utdallas.edu",
+      "officers": ["Sarah Taylor", "Amara Wang", "Sarah Ali"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Dance",
+        "Education",
+        "Performance",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/stoppretendingyoucantdance",
+      "website_url": "https://utdallas.presence.io/organization/stoppretendingyoucantdance",
+      "twitter_url": "https://x.com/stoppretendingyoucantdance"
+    },
+    {
+      "id": 41,
+      "name": "Strings Attached",
+      "about": "Strings Attached is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/download/storage/v1/b/utdnebula_jupiter/o/654d3632bfe4308bcdfc41c6-profile.png?generation=1753144498023989&alt=media&v=1769392192118",
+      "contact_email": "stringsattached@utdallas.edu",
+      "officers": ["Aisha Chen", "Zoe Anderson", "Liam Muller"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/stringsattached",
+      "website_url": "https://utdallas.presence.io/organization/stringsattached",
+      "twitter_url": "https://x.com/stringsattached"
+    },
+    {
+      "id": 42,
+      "name": "Students Promoting Acts of Random Kindness (SPARK)",
+      "about": "Students Promoting Acts of Random Kindness (SPARK) is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/download/storage/v1/b/utdnebula_jupiter/o/654d3635bfe4308bcdfc41d4-profile.png?generation=1753144520316206&alt=media",
+      "contact_email": "studentspromotingactsofrandomkindnessspark@utdallas.edu",
+      "officers": ["Aisha Okonkwo", "Kevin Sato", "Maya Nguyen"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/studentspromotingactsofrandomkindnessspark",
+      "website_url": "https://utdallas.presence.io/organization/studentspromotingactsofrandomkindnessspark",
+      "twitter_url": "https://x.com/studentspromotingactsofrandomkindnessspark"
+    },
+    {
+      "id": 43,
+      "name": "The Mercury",
+      "about": "The Mercury is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/download/storage/v1/b/utdnebula_jupiter/o/654d3639bfe4308bcdfc41f0-profile.png?generation=1753144521543345&alt=media",
+      "contact_email": "themercury@utdallas.edu",
+      "officers": ["Liam Miller", "Gabriel Smith", "Elena Kim", "Mia Kim"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/themercury",
+      "website_url": "https://utdallas.presence.io/organization/themercury",
+      "twitter_url": "https://x.com/themercury"
+    },
+    {
+      "id": 44,
+      "name": "The Retrograde",
+      "about": "The Retrograde is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/download/storage/v1/b/utdnebula_jupiter/o/njRGh2bYMQfDh4a4ARae-profile?generation=1765759923606302&alt=media&v=1765760213412",
+      "contact_email": "theretrograde@utdallas.edu",
+      "officers": ["Yuki Tanaka", "Marcus Hernandez"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/theretrograde",
+      "website_url": "https://utdallas.presence.io/organization/theretrograde",
+      "twitter_url": "https://x.com/theretrograde"
+    },
+    {
+      "id": 45,
+      "name": "The Riichi Mahjong Club",
+      "about": "The Riichi Mahjong Club is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/utdnebula_jupiter/654d3639bfe4308bcdfc41f7-profile?v=1770167346484",
+      "contact_email": "theriichimahjongclub@utdallas.edu",
+      "officers": ["Kevin Williams", "Sarah Garcia", "Kevin Nguyen"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/theriichimahjongclub",
+      "website_url": "https://utdallas.presence.io/organization/theriichimahjongclub",
+      "twitter_url": "https://x.com/theriichimahjongclub"
+    },
+    {
+      "id": 46,
+      "name": "UTD Giving heARTS",
+      "about": "UTD Giving heARTS is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/download/storage/v1/b/utdnebula_jupiter/o/A4cC3cmoGKBTcb2miIu1-profile?generation=1766447819932995&alt=media&v=1766447823085",
+      "contact_email": "utdgivinghearts@utdallas.edu",
+      "officers": ["Gabriel Hernandez", "Omar Brown", "Chen Smith"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/utdgivinghearts",
+      "website_url": "https://utdallas.presence.io/organization/utdgivinghearts",
+      "twitter_url": "https://x.com/utdgivinghearts"
+    },
+    {
+      "id": 47,
+      "name": "UTDesign Makerspace",
+      "about": "UTDesign Makerspace is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/utdnebula_jupiter/654d363dbfe4308bcdfc421f-profile?v=1769601549073",
+      "contact_email": "utdesignmakerspace@utdallas.edu",
+      "officers": ["Daniel Anderson", "Amara Chen"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/utdesignmakerspace",
+      "website_url": "https://utdallas.presence.io/organization/utdesignmakerspace",
+      "twitter_url": "https://x.com/utdesignmakerspace"
+    },
+    {
+      "id": 48,
+      "name": "Unicycle Club",
+      "about": "Unicycle Club is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/download/storage/v1/b/utdnebula_jupiter/o/654d363bbfe4308bcdfc4208-profile?generation=1767145735067388&alt=media&v=1768177317640",
+      "contact_email": "unicycleclub@utdallas.edu",
+      "officers": ["Chen Nguyen", "Aisha Wang", "Ethan Patel", "Elena Kim"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/unicycleclub",
+      "website_url": "https://utdallas.presence.io/organization/unicycleclub",
+      "twitter_url": "https://x.com/unicycleclub"
+    },
+    {
+      "id": 49,
+      "name": "Volunteer Proofreaders for Project Gutenberg",
+      "about": "Volunteer Proofreaders for Project Gutenberg is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/download/storage/v1/b/utdnebula_jupiter/o/654d363ebfe4308bcdfc422a-profile.png?generation=1753144523141354&alt=media",
+      "contact_email": "volunteerproofreadersforprojectgutenberg@utdallas.edu",
+      "officers": ["Arjun Smith", "Omar Nguyen", "Elena Sato", "Kevin Ali"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Service",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/volunteerproofreadersforprojectgutenberg",
+      "website_url": "https://utdallas.presence.io/organization/volunteerproofreadersforprojectgutenberg",
+      "twitter_url": "https://x.com/volunteerproofreadersforprojectgutenberg"
+    },
+    {
+      "id": 50,
+      "name": "180 Degrees Consulting",
+      "about": "180 Degrees Consulting is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/download/storage/v1/b/utdnebula_jupiter/o/654d35e4bfe4308bcdfc3fb9-profile.png?generation=1753144519765508&alt=media",
+      "contact_email": "180degreesconsulting@utdallas.edu",
+      "officers": ["Chloe Smith", "Chen Okonkwo", "Mia Garcia"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Consulting",
+        "Culture",
+        "Education",
+        "Social",
+        "Strategy",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/180degreesconsulting",
+      "website_url": "https://utdallas.presence.io/organization/180degreesconsulting",
+      "twitter_url": "https://x.com/180degreesconsulting"
+    },
+    {
+      "id": 51,
+      "name": "Active Minds UTD",
+      "about": "Active Minds UTD is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/download/storage/v1/b/utdnebula_jupiter/o/IY30EFOkMcQDK00QHrwE-profile?generation=1766026171095751&alt=media&v=1766026424135",
+      "contact_email": "activemindsutd@utdallas.edu",
+      "officers": [
+        "Marcus Taylor",
+        "Priya Ali",
+        "Gabriel Johnson",
+        "Marcus Das"
+      ],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/activemindsutd",
+      "website_url": "https://utdallas.presence.io/organization/activemindsutd",
+      "twitter_url": "https://x.com/activemindsutd"
+    },
+    {
+      "id": 52,
+      "name": "Allies to Advocates",
+      "about": "Allies to Advocates is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/utdnebula_jupiter/4sin93hFQCV-cm3D9THz-profile?v=1769395504117",
+      "contact_email": "alliestoadvocates@utdallas.edu",
+      "officers": ["Gabriel Miller", "Sarah Lee", "Amara Lopez"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/alliestoadvocates",
+      "website_url": "https://utdallas.presence.io/organization/alliestoadvocates",
+      "twitter_url": "https://x.com/alliestoadvocates"
+    },
+    {
+      "id": 53,
+      "name": "American Institute of Graphic Arts (AIGA @UTD)",
+      "about": "American Institute of Graphic Arts (AIGA @UTD) is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/download/storage/v1/b/utdnebula_jupiter/o/654d35eabfe4308bcdfc3fe3-profile.png?generation=1753144520593139&alt=media&v=1768591802041",
+      "contact_email": "americaninstituteofgraphicartsaigautd@utdallas.edu",
+      "officers": ["Leo Das", "Mia Garcia", "Priya Muller", "Noah Anderson"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Humanities",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/americaninstituteofgraphicartsaigautd",
+      "website_url": "https://utdallas.presence.io/organization/americaninstituteofgraphicartsaigautd",
+      "twitter_url": "https://x.com/americaninstituteofgraphicartsaigautd"
+    },
+    {
+      "id": 54,
+      "name": "American Medical Women's Association at UT Dallas",
+      "about": "American Medical Women's Association at UT Dallas is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/download/storage/v1/b/utdnebula_jupiter/o/654d35eabfe4308bcdfc3fe7-profile.png?generation=1753144521515177&alt=media",
+      "contact_email": "americanmedicalwomensassociationatutdallas@utdallas.edu",
+      "officers": ["Chloe Ali", "Priya Chen", "Elena Chen"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Biology",
+        "Culture",
+        "Education",
+        "Inclusion",
+        "Medicine",
+        "Social"
+      ],
+      "instagram_url": "https://www.instagram.com/americanmedicalwomensassociationatutdallas",
+      "website_url": "https://utdallas.presence.io/organization/americanmedicalwomensassociationatutdallas",
+      "twitter_url": "https://x.com/americanmedicalwomensassociationatutdallas"
+    },
+    {
+      "id": 55,
+      "name": "Anim3",
+      "about": "Anim3 is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/download/storage/v1/b/utdnebula_jupiter/o/654d35ebbfe4308bcdfc3ff0-profile.png?generation=1753144521017979&alt=media",
+      "contact_email": "anim3@utdallas.edu",
+      "officers": ["Kevin Johnson", "Emma Das", "Isabella Thomas"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/anim3",
+      "website_url": "https://utdallas.presence.io/organization/anim3",
+      "twitter_url": "https://x.com/anim3"
+    },
+    {
+      "id": 56,
+      "name": "Association for Computing Machinery",
+      "about": "Association for Computing Machinery is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/utdnebula_jupiter/654d35edbfe4308bcdfc4005-profile?v=1768965564960",
+      "contact_email": "associationforcomputingmachinery@utdallas.edu",
+      "officers": ["Arjun Chen", "Elena Lee", "Sarah Chen"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "CS",
+        "Culture",
+        "Education",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/associationforcomputingmachinery",
+      "website_url": "https://utdallas.presence.io/organization/associationforcomputingmachinery",
+      "twitter_url": "https://x.com/associationforcomputingmachinery"
+    },
+    {
+      "id": 57,
+      "name": "Autoimmune Awareness Organization",
+      "about": "Autoimmune Awareness Organization is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/utdnebula_jupiter/XegQdPnHtEAf2l8v4IGz-profile?v=1771472533879",
+      "contact_email": "autoimmuneawarenessorganization@utdallas.edu",
+      "officers": ["David Lopez", "Amara Lopez", "Sofia Ali", "Leo Nguyen"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/autoimmuneawarenessorganization",
+      "website_url": "https://utdallas.presence.io/organization/autoimmuneawarenessorganization",
+      "twitter_url": "https://x.com/autoimmuneawarenessorganization"
+    },
+    {
+      "id": 58,
+      "name": "Best Buddies UTD",
+      "about": "Best Buddies UTD is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/download/storage/v1/b/utdnebula_jupiter/o/654d35f0bfe4308bcdfc401b-profile.png?generation=1753144520927320&alt=media",
+      "contact_email": "bestbuddiesutd@utdallas.edu",
+      "officers": ["Sofia Chen", "Chen Nguyen", "Chen Hernandez", "Maya Das"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/bestbuddiesutd",
+      "website_url": "https://utdallas.presence.io/organization/bestbuddiesutd",
+      "twitter_url": "https://x.com/bestbuddiesutd"
+    },
+    {
+      "id": 59,
+      "name": "BiotechUTD",
+      "about": "BiotechUTD is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/download/storage/v1/b/utdnebula_jupiter/o/8v0oSMWLfWQFVsJevLhK-profile?generation=1766345950109635&alt=media&v=1766345950578",
+      "contact_email": "biotechutd@utdallas.edu",
+      "officers": ["Elena Nguyen", "Mia Brown"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/biotechutd",
+      "website_url": "https://utdallas.presence.io/organization/biotechutd",
+      "twitter_url": "https://x.com/biotechutd"
+    },
+    {
+      "id": 60,
+      "name": "Chinese Dancing Crew",
+      "about": "Chinese Dancing Crew is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/download/storage/v1/b/utdnebula_jupiter/o/654d35f4bfe4308bcdfc403b-profile.png?generation=1753144521706405&alt=media",
+      "contact_email": "chinesedancingcrew@utdallas.edu",
+      "officers": ["Liam Taylor", "Priya Smith", "Chen Garcia", "Arjun Kim"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/chinesedancingcrew",
+      "website_url": "https://utdallas.presence.io/organization/chinesedancingcrew",
+      "twitter_url": "https://x.com/chinesedancingcrew"
+    },
+    {
+      "id": 61,
+      "name": "Club Improv",
+      "about": "Club Improv is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/download/storage/v1/b/utdnebula_jupiter/o/654d35f6bfe4308bcdfc4046-profile.png?generation=1753144520246278&alt=media",
+      "contact_email": "clubimprov@utdallas.edu",
+      "officers": ["Gabriel Okonkwo", "Maya Rodriguez", "Aisha Smith"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Performance",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/clubimprov",
+      "website_url": "https://utdallas.presence.io/organization/clubimprov",
+      "twitter_url": "https://x.com/clubimprov"
+    },
+    {
+      "id": 62,
+      "name": "College Democrats at UTD",
+      "about": "College Democrats at UTD is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/utdnebula_jupiter/654d35f6bfe4308bcdfc404b-profile?v=1768630090356",
+      "contact_email": "collegedemocratsatutd@utdallas.edu",
+      "officers": ["Priya Chen", "Chen Johnson", "Daniel Miller", "Ethan Sato"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/collegedemocratsatutd",
+      "website_url": "https://utdallas.presence.io/organization/collegedemocratsatutd",
+      "twitter_url": "https://x.com/collegedemocratsatutd"
+    },
+    {
+      "id": 63,
+      "name": "College Life",
+      "about": "College Life is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/download/storage/v1/b/utdnebula_jupiter/o/654d35f6bfe4308bcdfc404d-profile.png?generation=1753144520995215&alt=media&v=1768844899836",
+      "contact_email": "collegelife@utdallas.edu",
+      "officers": ["Arjun Williams", "Chen Miller", "Isabella Anderson"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Biology",
+        "Culture",
+        "Education",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/collegelife",
+      "website_url": "https://utdallas.presence.io/organization/collegelife",
+      "twitter_url": "https://x.com/collegelife"
+    },
+    {
+      "id": 64,
+      "name": "Comet Golf",
+      "about": "Comet Golf is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/download/storage/v1/b/utdnebula_jupiter/o/654d35f5bfe4308bcdfc4043-profile?generation=1767977970059740&alt=media&v=1769467900751",
+      "contact_email": "cometgolf@utdallas.edu",
+      "officers": [
+        "David Anderson",
+        "Chloe Taylor",
+        "Isabella Wang",
+        "Ethan Garcia"
+      ],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/cometgolf",
+      "website_url": "https://utdallas.presence.io/organization/cometgolf",
+      "twitter_url": "https://x.com/cometgolf"
+    },
+    {
+      "id": 65,
+      "name": "Comet Solar Racing",
+      "about": "Comet Solar Racing is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/download/storage/v1/b/utdnebula_jupiter/o/654d35fabfe4308bcdfc405d-profile.png?generation=1753144523559222&alt=media",
+      "contact_email": "cometsolarracing@utdallas.edu",
+      "officers": [
+        "Noah Anderson",
+        "Priya Rodriguez",
+        "Maya Smith",
+        "Gabriel Miller"
+      ],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Racing",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/cometsolarracing",
+      "website_url": "https://utdallas.presence.io/organization/cometsolarracing",
+      "twitter_url": "https://x.com/cometsolarracing"
+    },
+    {
+      "id": 66,
+      "name": "DECA",
+      "about": "DECA is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/download/storage/v1/b/utdnebula_jupiter/o/654d35febfe4308bcdfc407b-profile.png?generation=1753144519653223&alt=media",
+      "contact_email": "deca@utdallas.edu",
+      "officers": ["Sarah Anderson", "Gabriel Rodriguez"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/deca",
+      "website_url": "https://utdallas.presence.io/organization/deca",
+      "twitter_url": "https://x.com/deca"
+    },
+    {
+      "id": 67,
+      "name": "Delta Epsilon Psi",
+      "about": "Delta Epsilon Psi is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/download/storage/v1/b/utdnebula_jupiter/o/654d35febfe4308bcdfc407f-profile.png?generation=1753144523187033&alt=media",
+      "contact_email": "deltaepsilonpsi@utdallas.edu",
+      "officers": ["Sofia Rodriguez", "Chloe Okonkwo", "Daniel Wang"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/deltaepsilonpsi",
+      "website_url": "https://utdallas.presence.io/organization/deltaepsilonpsi",
+      "twitter_url": "https://x.com/deltaepsilonpsi"
+    },
+    {
+      "id": 68,
+      "name": "Delta Kappa Delta Sorority",
+      "about": "Delta Kappa Delta Sorority is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/download/storage/v1/b/utdnebula_jupiter/o/654d35febfe4308bcdfc4081-profile.png?generation=1753144495618028&alt=media",
+      "contact_email": "deltakappadeltasorority@utdallas.edu",
+      "officers": ["Amara Miller", "Gabriel Wang"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Fraternity",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/deltakappadeltasorority",
+      "website_url": "https://utdallas.presence.io/organization/deltakappadeltasorority",
+      "twitter_url": "https://x.com/deltakappadeltasorority"
+    },
+    {
+      "id": 69,
+      "name": "Delta Sigma Theta Sorority, Inc.",
+      "about": "Delta Sigma Theta Sorority, Inc. is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/download/storage/v1/b/utdnebula_jupiter/o/654d35ffbfe4308bcdfc4083-profile.png?generation=1753144520827509&alt=media",
+      "contact_email": "deltasigmathetasororityinc@utdallas.edu",
+      "officers": ["Chloe Smith", "Maya Patel", "Yuki Anderson", "David Gomez"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Fraternity",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/deltasigmathetasororityinc",
+      "website_url": "https://utdallas.presence.io/organization/deltasigmathetasororityinc",
+      "twitter_url": "https://x.com/deltasigmathetasororityinc"
+    },
+    {
+      "id": 70,
+      "name": "Design Society Student Chapter",
+      "about": "Design Society Student Chapter is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/download/storage/v1/b/utdnebula_jupiter/o/R9GsislaT_LyYS4Y4ew9-profile?generation=1767458717582815&alt=media&v=1769726378630",
+      "contact_email": "designsocietystudentchapter@utdallas.edu",
+      "officers": ["Omar Patel", "David Garcia"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Art",
+        "Creative",
+        "Culture",
+        "Design",
+        "Education",
+        "Social"
+      ],
+      "instagram_url": "https://www.instagram.com/designsocietystudentchapter",
+      "website_url": "https://utdallas.presence.io/organization/designsocietystudentchapter",
+      "twitter_url": "https://x.com/designsocietystudentchapter"
+    },
+    {
+      "id": 71,
+      "name": "Future Academic Mentorship",
+      "about": "Future Academic Mentorship is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/download/storage/v1/b/utdnebula_jupiter/o/654d3607bfe4308bcdfc40af-profile.png?generation=1753144521140383&alt=media",
+      "contact_email": "futureacademicmentorship@utdallas.edu",
+      "officers": ["Zoe Rodriguez", "Ethan Garcia", "Isabella Patel"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/futureacademicmentorship",
+      "website_url": "https://utdallas.presence.io/organization/futureacademicmentorship",
+      "twitter_url": "https://x.com/futureacademicmentorship"
+    },
+    {
+      "id": 72,
+      "name": "Hearts for the Homeless @ UTD",
+      "about": "Hearts for the Homeless @ UTD is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/download/storage/v1/b/utdnebula_jupiter/o/654d360ebfe4308bcdfc40d9-profile?generation=1765984875074298&alt=media&v=1765985446574",
+      "contact_email": "heartsforthehomelessutd@utdallas.edu",
+      "officers": ["Mia Nguyen", "Priya Lopez"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/heartsforthehomelessutd",
+      "website_url": "https://utdallas.presence.io/organization/heartsforthehomelessutd",
+      "twitter_url": "https://x.com/heartsforthehomelessutd"
+    },
+    {
+      "id": 73,
+      "name": "International Christian Fellowship (ICF)",
+      "about": "International Christian Fellowship (ICF) is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/download/storage/v1/b/utdnebula_jupiter/o/654d3616bfe4308bcdfc40f2-profile.png?generation=1753144522785227&alt=media",
+      "contact_email": "internationalchristianfellowshipicf@utdallas.edu",
+      "officers": ["Isabella Patel", "Chloe Hernandez"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "International Relations",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/internationalchristianfellowshipicf",
+      "website_url": "https://utdallas.presence.io/organization/internationalchristianfellowshipicf",
+      "twitter_url": "https://x.com/internationalchristianfellowshipicf"
+    },
+    {
+      "id": 74,
+      "name": "Iranian Student Community",
+      "about": "Iranian Student Community is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/download/storage/v1/b/utdnebula_jupiter/o/654d3617bfe4308bcdfc40f6-profile.png?generation=1753144521893428&alt=media",
+      "contact_email": "iranianstudentcommunity@utdallas.edu",
+      "officers": ["David Muller", "Priya Kim"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/iranianstudentcommunity",
+      "website_url": "https://utdallas.presence.io/organization/iranianstudentcommunity",
+      "twitter_url": "https://x.com/iranianstudentcommunity"
+    },
+    {
+      "id": 75,
+      "name": "Kannada Sangha @ UTD",
+      "about": "Kannada Sangha @ UTD is a student organization at the University of Texas at Dallas. We are dedicated to building community and providing resources for students interested in this field.",
+      "logo_url": "https://storage.googleapis.com/download/storage/v1/b/utdnebula_jupiter/o/654d3618bfe4308bcdfc4101-profile.png?generation=1753144520309583&alt=media",
+      "contact_email": "kannadasanghautd@utdallas.edu",
+      "officers": ["Yuki Smith", "Ethan Sato", "Leo Anderson"],
+      "tags": [
+        "UTD",
+        "Student Org",
+        "Culture",
+        "Education",
+        "Social",
+        "Volunteering"
+      ],
+      "instagram_url": "https://www.instagram.com/kannadasanghautd",
+      "website_url": "https://utdallas.presence.io/organization/kannadasanghautd",
+      "twitter_url": "https://x.com/kannadasanghautd"
+    }
+  ],
+  "tags": [
+    "Technology",
+    "Open Source",
+    "Software",
+    "Gaming",
+    "Development",
+    "Art",
+    "Finance",
+    "Blockchain",
+    "Data",
+    "Python",
+    "Analytics",
+    "AI",
+    "Machine Learning",
+    "Research",
+    "Service",
+    "Baking",
+    "Social",
+    "Consulting",
+    "Business",
+    "Professional",
+    "Fraternity",
+    "Cloud",
+    "AWS",
+    "Infrastructure",
+    "Marketing",
+    "Creative",
+    "CS",
+    "Coding",
+    "Events",
+    "Inclusion",
+    "Women in Tech",
+    "Mentorship",
+    "Security",
+    "Hacking",
+    "Privacy",
+    "Engineering",
+    "Hardware",
+    "Robotics",
+    "Math",
+    "Theory",
+    "Education",
+    "Information Systems",
+    "Medicine",
+    "Pre-Health",
+    "Science",
+    "Environment",
+    "Sustainability",
+    "Games",
+    "Strategy",
+    "Investing",
+    "Diversity",
+    "Design",
+    "UI/UX",
+    "Biology",
+    "Law",
+    "Public Speaking",
+    "Competition",
+    "Tabletop",
+    "Esports",
+    "Space",
+    "Psychology",
+    "Humanities",
+    "Philosophy",
+    "Discussion",
+    "Volunteering",
+    "Physics",
+    "Innovation",
+    "Entrepreneurship",
+    "Politics",
+    "International Relations",
+    "Mechanical",
+    "Language",
+    "Culture",
+    "Sports",
+    "Outdoors",
+    "Skill",
+    "Music",
+    "Anime",
+    "Performance",
+    "OS",
+    "Writing",
+    "Arts",
+    "Media",
+    "Film",
+    "Journalism",
+    "Dentistry",
+    "Economics",
+    "Social Science",
+    "Policy",
+    "Photography",
+    "Activism",
+    "Recreation",
+    "Conservation",
+    "Pop Culture",
+    "Women in STEM",
+    "Graduate",
+    "Retail",
+    "Fashion",
+    "Neuroscience",
+    "Leadership",
+    "Automotive",
+    "Racing",
+    "Animals",
+    "Energy",
+    "Chess",
+    "Elite",
+    "Chemistry",
+    "Diplomacy",
+    "Nanotech",
+    "Health",
+    "Wellness",
+    "Dance",
+    "Earth",
+    "Global",
+    "Support",
+    "Production",
+    "Ethics",
+    "Optometry",
+    "Streaming"
+  ],
+  "events": [
+    {
+      "club_id": 1,
+      "title": "The Dialogue Society: Project Showcase",
+      "start_time": "2026-11-25T19:00:00",
+      "end_time": "2026-11-25T21:00:00",
+      "description": "Members present their latest work, findings, or creations to the group for feedback and celebration."
+    },
+    {
+      "club_id": 1,
+      "title": "The Dialogue Society: Collaboration Session",
+      "start_time": "2026-10-09T18:00:00",
+      "end_time": "2026-10-09T20:00:00",
+      "description": "A dedicated block of time for members to work together on shared initiatives and brainstorm new ideas."
+    },
+    {
+      "club_id": 2,
+      "title": "Comets AI Research (CAIR): End of Month Celebration",
+      "start_time": "2026-11-16T11:00:00",
+      "end_time": "2026-11-16T12:00:00",
+      "description": "Wrapping up our monthly achievements with a fun social gathering and highlights."
+    },
+    {
+      "club_id": 2,
+      "title": "Comets AI Research (CAIR): Career Development Workshop",
+      "start_time": "2026-10-18T10:00:00",
+      "end_time": "2026-10-18T12:00:00",
+      "description": "Practical advice on resumes, interviewing, and networking within our specific field."
+    },
+    {
+      "club_id": 3,
+      "title": "Artificial Intelligence Society: General Body Meeting",
+      "start_time": "2026-09-17T14:00:00",
+      "end_time": "2026-09-17T15:00:00",
+      "description": "Our monthly gathering to discuss updates, member feedback, and upcoming plans for the semester."
+    },
+    {
+      "club_id": 4,
+      "title": "Baking for a Cause: Guest Speaker Panel",
+      "start_time": "2026-11-27T11:00:00",
+      "end_time": "2026-11-27T14:00:00",
+      "description": "An insightful discussion featuring industry professionals and experts sharing their experiences."
+    },
+    {
+      "club_id": 5,
+      "title": "Asian Student Organization: Project Showcase",
+      "start_time": "2026-09-13T17:00:00",
+      "end_time": "2026-09-13T19:00:00",
+      "description": "Members present their latest work, findings, or creations to the group for feedback and celebration."
+    },
+    {
+      "club_id": 6,
+      "title": "Board Gaming Club: Collaboration Session",
+      "start_time": "2026-10-01T18:00:00",
+      "end_time": "2026-10-01T21:00:00",
+      "description": "A dedicated block of time for members to work together on shared initiatives and brainstorm new ideas."
+    },
+    {
+      "club_id": 6,
+      "title": "Board Gaming Club: Study Jam",
+      "start_time": "2026-10-12T18:00:00",
+      "end_time": "2026-10-12T20:00:00",
+      "description": "A focused session to work on academic or professional goals in a supportive group environment."
+    },
+    {
+      "club_id": 7,
+      "title": "BrainHealth Champions: General Body Meeting",
+      "start_time": "2026-10-09T14:00:00",
+      "end_time": "2026-10-09T17:00:00",
+      "description": "Our monthly gathering to discuss updates, member feedback, and upcoming plans for the semester."
+    },
+    {
+      "club_id": 7,
+      "title": "BrainHealth Champions: Introductory Workshop",
+      "start_time": "2026-11-14T10:00:00",
+      "end_time": "2026-11-14T11:00:00",
+      "description": "A hands-on session for beginners to learn the core skills and tools relevant to our mission."
+    },
+    {
+      "club_id": 7,
+      "title": "BrainHealth Champions: Project Showcase",
+      "start_time": "2026-10-28T12:00:00",
+      "end_time": "2026-10-28T14:00:00",
+      "description": "Members present their latest work, findings, or creations to the group for feedback and celebration."
+    },
+    {
+      "club_id": 8,
+      "title": "Ascend UTD: General Body Meeting",
+      "start_time": "2026-11-02T16:00:00",
+      "end_time": "2026-11-02T19:00:00",
+      "description": "Our monthly gathering to discuss updates, member feedback, and upcoming plans for the semester."
+    },
+    {
+      "club_id": 9,
+      "title": "Coalition of Psychology/Psi Chi: General Body Meeting",
+      "start_time": "2026-11-15T18:00:00",
+      "end_time": "2026-11-15T19:00:00",
+      "description": "Our monthly gathering to discuss updates, member feedback, and upcoming plans for the semester."
+    },
+    {
+      "club_id": 9,
+      "title": "Coalition of Psychology/Psi Chi: Guest Speaker Panel",
+      "start_time": "2026-09-25T10:00:00",
+      "end_time": "2026-09-25T12:00:00",
+      "description": "An insightful discussion featuring industry professionals and experts sharing their experiences."
+    },
+    {
+      "club_id": 9,
+      "title": "Coalition of Psychology/Psi Chi: Introductory Workshop",
+      "start_time": "2026-11-14T17:00:00",
+      "end_time": "2026-11-14T20:00:00",
+      "description": "A hands-on session for beginners to learn the core skills and tools relevant to our mission."
+    },
+    {
+      "club_id": 10,
+      "title": "Novis A Cappella: End of Month Celebration",
+      "start_time": "2026-11-01T17:00:00",
+      "end_time": "2026-11-01T20:00:00",
+      "description": "Wrapping up our monthly achievements with a fun social gathering and highlights."
+    },
+    {
+      "club_id": 10,
+      "title": "Novis A Cappella: Guest Speaker Panel",
+      "start_time": "2026-11-28T11:00:00",
+      "end_time": "2026-11-28T13:00:00",
+      "description": "An insightful discussion featuring industry professionals and experts sharing their experiences."
+    },
+    {
+      "club_id": 11,
+      "title": "Dallas Formula Racing: Career Development Workshop",
+      "start_time": "2026-09-28T15:00:00",
+      "end_time": "2026-09-28T18:00:00",
+      "description": "Practical advice on resumes, interviewing, and networking within our specific field."
+    },
+    {
+      "club_id": 11,
+      "title": "Dallas Formula Racing: Project Showcase",
+      "start_time": "2026-11-18T13:00:00",
+      "end_time": "2026-11-18T16:00:00",
+      "description": "Members present their latest work, findings, or creations to the group for feedback and celebration."
+    },
+    {
+      "club_id": 12,
+      "title": "Agaram Tamil Student Organization: Guest Speaker Panel",
+      "start_time": "2026-11-02T15:00:00",
+      "end_time": "2026-11-02T16:00:00",
+      "description": "An insightful discussion featuring industry professionals and experts sharing their experiences."
+    },
+    {
+      "club_id": 12,
+      "title": "Agaram Tamil Student Organization: Study Jam",
+      "start_time": "2026-09-21T18:00:00",
+      "end_time": "2026-09-21T21:00:00",
+      "description": "A focused session to work on academic or professional goals in a supportive group environment."
+    },
+    {
+      "club_id": 13,
+      "title": "Books Bevs: Study Jam",
+      "start_time": "2026-10-16T14:00:00",
+      "end_time": "2026-10-16T16:00:00",
+      "description": "A focused session to work on academic or professional goals in a supportive group environment."
+    },
+    {
+      "club_id": 13,
+      "title": "Books Bevs: Guest Speaker Panel",
+      "start_time": "2026-10-18T11:00:00",
+      "end_time": "2026-10-18T12:00:00",
+      "description": "An insightful discussion featuring industry professionals and experts sharing their experiences."
+    },
+    {
+      "club_id": 13,
+      "title": "Books Bevs: Collaboration Session",
+      "start_time": "2026-11-12T10:00:00",
+      "end_time": "2026-11-12T12:00:00",
+      "description": "A dedicated block of time for members to work together on shared initiatives and brainstorm new ideas."
+    },
+    {
+      "club_id": 14,
+      "title": "Crissa's Community Outreach: Introductory Workshop",
+      "start_time": "2026-10-27T12:00:00",
+      "end_time": "2026-10-27T15:00:00",
+      "description": "A hands-on session for beginners to learn the core skills and tools relevant to our mission."
+    },
+    {
+      "club_id": 14,
+      "title": "Crissa's Community Outreach: Collaboration Session",
+      "start_time": "2026-11-28T15:00:00",
+      "end_time": "2026-11-28T17:00:00",
+      "description": "A dedicated block of time for members to work together on shared initiatives and brainstorm new ideas."
+    },
+    {
+      "club_id": 14,
+      "title": "Crissa's Community Outreach: Study Jam",
+      "start_time": "2026-11-28T19:00:00",
+      "end_time": "2026-11-28T22:00:00",
+      "description": "A focused session to work on academic or professional goals in a supportive group environment."
+    },
+    {
+      "club_id": 15,
+      "title": "Neuroden: End of Month Celebration",
+      "start_time": "2026-09-01T16:00:00",
+      "end_time": "2026-09-01T18:00:00",
+      "description": "Wrapping up our monthly achievements with a fun social gathering and highlights."
+    },
+    {
+      "club_id": 16,
+      "title": "Pre-Physician Assistant Society: End of Month Celebration",
+      "start_time": "2026-10-31T12:00:00",
+      "end_time": "2026-10-31T13:00:00",
+      "description": "Wrapping up our monthly achievements with a fun social gathering and highlights."
+    },
+    {
+      "club_id": 16,
+      "title": "Pre-Physician Assistant Society: Guest Speaker Panel",
+      "start_time": "2026-09-29T16:00:00",
+      "end_time": "2026-09-29T18:00:00",
+      "description": "An insightful discussion featuring industry professionals and experts sharing their experiences."
+    },
+    {
+      "club_id": 17,
+      "title": "Roundnet at UT Dallas (RN@UTD): Career Development Workshop",
+      "start_time": "2026-09-13T13:00:00",
+      "end_time": "2026-09-13T16:00:00",
+      "description": "Practical advice on resumes, interviewing, and networking within our specific field."
+    },
+    {
+      "club_id": 18,
+      "title": "Service-dogs In Training (SIT): Introductory Workshop",
+      "start_time": "2026-11-24T12:00:00",
+      "end_time": "2026-11-24T13:00:00",
+      "description": "A hands-on session for beginners to learn the core skills and tools relevant to our mission."
+    },
+    {
+      "club_id": 18,
+      "title": "Service-dogs In Training (SIT): Collaboration Session",
+      "start_time": "2026-09-08T16:00:00",
+      "end_time": "2026-09-08T18:00:00",
+      "description": "A dedicated block of time for members to work together on shared initiatives and brainstorm new ideas."
+    },
+    {
+      "club_id": 18,
+      "title": "Service-dogs In Training (SIT): Career Development Workshop",
+      "start_time": "2026-10-09T19:00:00",
+      "end_time": "2026-10-09T22:00:00",
+      "description": "Practical advice on resumes, interviewing, and networking within our specific field."
+    },
+    {
+      "club_id": 19,
+      "title": "Student Union and Activities Advisory Board (SUAAB): End of Month Celebration",
+      "start_time": "2026-11-07T14:00:00",
+      "end_time": "2026-11-07T15:00:00",
+      "description": "Wrapping up our monthly achievements with a fun social gathering and highlights."
+    },
+    {
+      "club_id": 19,
+      "title": "Student Union and Activities Advisory Board (SUAAB): Career Development Workshop",
+      "start_time": "2026-11-24T16:00:00",
+      "end_time": "2026-11-24T19:00:00",
+      "description": "Practical advice on resumes, interviewing, and networking within our specific field."
+    },
+    {
+      "club_id": 20,
+      "title": "Women Pursuing Law: Introductory Workshop",
+      "start_time": "2026-11-02T19:00:00",
+      "end_time": "2026-11-02T21:00:00",
+      "description": "A hands-on session for beginners to learn the core skills and tools relevant to our mission."
+    },
+    {
+      "club_id": 20,
+      "title": "Women Pursuing Law: General Body Meeting",
+      "start_time": "2026-11-06T14:00:00",
+      "end_time": "2026-11-06T17:00:00",
+      "description": "Our monthly gathering to discuss updates, member feedback, and upcoming plans for the semester."
+    },
+    {
+      "club_id": 20,
+      "title": "Women Pursuing Law: Study Jam",
+      "start_time": "2026-10-11T10:00:00",
+      "end_time": "2026-10-11T11:00:00",
+      "description": "A focused session to work on academic or professional goals in a supportive group environment."
+    },
+    {
+      "club_id": 21,
+      "title": "200PERCENT: Collaboration Session",
+      "start_time": "2026-11-01T10:00:00",
+      "end_time": "2026-11-01T11:00:00",
+      "description": "A dedicated block of time for members to work together on shared initiatives and brainstorm new ideas."
+    },
+    {
+      "club_id": 21,
+      "title": "200PERCENT: Study Jam",
+      "start_time": "2026-10-01T12:00:00",
+      "end_time": "2026-10-01T13:00:00",
+      "description": "A focused session to work on academic or professional goals in a supportive group environment."
+    },
+    {
+      "club_id": 22,
+      "title": "Alpha Epsilon Delta: Introductory Workshop",
+      "start_time": "2026-09-23T14:00:00",
+      "end_time": "2026-09-23T16:00:00",
+      "description": "A hands-on session for beginners to learn the core skills and tools relevant to our mission."
+    },
+    {
+      "club_id": 23,
+      "title": "American Institute of Aeronautics and Astronautics UTD: Guest Speaker Panel",
+      "start_time": "2026-11-14T18:00:00",
+      "end_time": "2026-11-14T21:00:00",
+      "description": "An insightful discussion featuring industry professionals and experts sharing their experiences."
+    },
+    {
+      "club_id": 23,
+      "title": "American Institute of Aeronautics and Astronautics UTD: Study Jam",
+      "start_time": "2026-10-01T12:00:00",
+      "end_time": "2026-10-01T13:00:00",
+      "description": "A focused session to work on academic or professional goals in a supportive group environment."
+    },
+    {
+      "club_id": 24,
+      "title": "Artists in Medicine: Social Mixer",
+      "start_time": "2026-09-10T12:00:00",
+      "end_time": "2026-09-10T15:00:00",
+      "description": "A casual event to meet fellow members, network, and enjoy some refreshments."
+    },
+    {
+      "club_id": 24,
+      "title": "Artists in Medicine: Study Jam",
+      "start_time": "2026-09-29T13:00:00",
+      "end_time": "2026-09-29T16:00:00",
+      "description": "A focused session to work on academic or professional goals in a supportive group environment."
+    },
+    {
+      "club_id": 25,
+      "title": "Association for Information Systems: Project Showcase",
+      "start_time": "2026-09-19T16:00:00",
+      "end_time": "2026-09-19T17:00:00",
+      "description": "Members present their latest work, findings, or creations to the group for feedback and celebration."
+    },
+    {
+      "club_id": 25,
+      "title": "Association for Information Systems: Social Mixer",
+      "start_time": "2026-10-17T17:00:00",
+      "end_time": "2026-10-17T19:00:00",
+      "description": "A casual event to meet fellow members, network, and enjoy some refreshments."
+    },
+    {
+      "club_id": 26,
+      "title": "Association of Digital Music Creators: Career Development Workshop",
+      "start_time": "2026-09-05T11:00:00",
+      "end_time": "2026-09-05T12:00:00",
+      "description": "Practical advice on resumes, interviewing, and networking within our specific field."
+    },
+    {
+      "club_id": 26,
+      "title": "Association of Digital Music Creators: Introductory Workshop",
+      "start_time": "2026-11-02T14:00:00",
+      "end_time": "2026-11-02T17:00:00",
+      "description": "A hands-on session for beginners to learn the core skills and tools relevant to our mission."
+    },
+    {
+      "club_id": 27,
+      "title": "Association of Energy Engineers: End of Month Celebration",
+      "start_time": "2026-11-19T13:00:00",
+      "end_time": "2026-11-19T14:00:00",
+      "description": "Wrapping up our monthly achievements with a fun social gathering and highlights."
+    },
+    {
+      "club_id": 27,
+      "title": "Association of Energy Engineers: Guest Speaker Panel",
+      "start_time": "2026-11-19T14:00:00",
+      "end_time": "2026-11-19T16:00:00",
+      "description": "An insightful discussion featuring industry professionals and experts sharing their experiences."
+    },
+    {
+      "club_id": 27,
+      "title": "Association of Energy Engineers: Introductory Workshop",
+      "start_time": "2026-11-23T19:00:00",
+      "end_time": "2026-11-23T21:00:00",
+      "description": "A hands-on session for beginners to learn the core skills and tools relevant to our mission."
+    },
+    {
+      "club_id": 28,
+      "title": "Care Crafts Project at UTD: Career Development Workshop",
+      "start_time": "2026-11-26T12:00:00",
+      "end_time": "2026-11-26T14:00:00",
+      "description": "Practical advice on resumes, interviewing, and networking within our specific field."
+    },
+    {
+      "club_id": 28,
+      "title": "Care Crafts Project at UTD: Social Mixer",
+      "start_time": "2026-10-09T15:00:00",
+      "end_time": "2026-10-09T17:00:00",
+      "description": "A casual event to meet fellow members, network, and enjoy some refreshments."
+    },
+    {
+      "club_id": 29,
+      "title": "Comet Robotics at UT Dallas: End of Month Celebration",
+      "start_time": "2026-10-18T10:00:00",
+      "end_time": "2026-10-18T13:00:00",
+      "description": "Wrapping up our monthly achievements with a fun social gathering and highlights."
+    },
+    {
+      "club_id": 29,
+      "title": "Comet Robotics at UT Dallas: Guest Speaker Panel",
+      "start_time": "2026-10-26T11:00:00",
+      "end_time": "2026-10-26T13:00:00",
+      "description": "An insightful discussion featuring industry professionals and experts sharing their experiences."
+    },
+    {
+      "club_id": 29,
+      "title": "Comet Robotics at UT Dallas: Career Development Workshop",
+      "start_time": "2026-11-01T13:00:00",
+      "end_time": "2026-11-01T15:00:00",
+      "description": "Practical advice on resumes, interviewing, and networking within our specific field."
+    },
+    {
+      "club_id": 30,
+      "title": "Contra Corners: Introductory Workshop",
+      "start_time": "2026-11-30T18:00:00",
+      "end_time": "2026-11-30T20:00:00",
+      "description": "A hands-on session for beginners to learn the core skills and tools relevant to our mission."
+    },
+    {
+      "club_id": 31,
+      "title": "Developer Student Club: Collaboration Session",
+      "start_time": "2026-11-15T18:00:00",
+      "end_time": "2026-11-15T19:00:00",
+      "description": "A dedicated block of time for members to work together on shared initiatives and brainstorm new ideas."
+    },
+    {
+      "club_id": 31,
+      "title": "Developer Student Club: Guest Speaker Panel",
+      "start_time": "2026-11-22T17:00:00",
+      "end_time": "2026-11-22T18:00:00",
+      "description": "An insightful discussion featuring industry professionals and experts sharing their experiences."
+    },
+    {
+      "club_id": 32,
+      "title": "Filipino Student Association: Guest Speaker Panel",
+      "start_time": "2026-10-09T15:00:00",
+      "end_time": "2026-10-09T18:00:00",
+      "description": "An insightful discussion featuring industry professionals and experts sharing their experiences."
+    },
+    {
+      "club_id": 32,
+      "title": "Filipino Student Association: Introductory Workshop",
+      "start_time": "2026-11-06T19:00:00",
+      "end_time": "2026-11-06T22:00:00",
+      "description": "A hands-on session for beginners to learn the core skills and tools relevant to our mission."
+    },
+    {
+      "club_id": 32,
+      "title": "Filipino Student Association: Social Mixer",
+      "start_time": "2026-11-18T17:00:00",
+      "end_time": "2026-11-18T20:00:00",
+      "description": "A casual event to meet fellow members, network, and enjoy some refreshments."
+    },
+    {
+      "club_id": 33,
+      "title": "FinTech UTD: Introductory Workshop",
+      "start_time": "2026-09-15T15:00:00",
+      "end_time": "2026-09-15T17:00:00",
+      "description": "A hands-on session for beginners to learn the core skills and tools relevant to our mission."
+    },
+    {
+      "club_id": 33,
+      "title": "FinTech UTD: Guest Speaker Panel",
+      "start_time": "2026-10-19T15:00:00",
+      "end_time": "2026-10-19T18:00:00",
+      "description": "An insightful discussion featuring industry professionals and experts sharing their experiences."
+    },
+    {
+      "club_id": 34,
+      "title": "Indian Students Association: Project Showcase",
+      "start_time": "2026-11-03T16:00:00",
+      "end_time": "2026-11-03T19:00:00",
+      "description": "Members present their latest work, findings, or creations to the group for feedback and celebration."
+    },
+    {
+      "club_id": 34,
+      "title": "Indian Students Association: Introductory Workshop",
+      "start_time": "2026-09-03T18:00:00",
+      "end_time": "2026-09-03T20:00:00",
+      "description": "A hands-on session for beginners to learn the core skills and tools relevant to our mission."
+    },
+    {
+      "club_id": 35,
+      "title": "Marathi Mitra Mandal: Introductory Workshop",
+      "start_time": "2026-10-15T18:00:00",
+      "end_time": "2026-10-15T19:00:00",
+      "description": "A hands-on session for beginners to learn the core skills and tools relevant to our mission."
+    },
+    {
+      "club_id": 35,
+      "title": "Marathi Mitra Mandal: Social Mixer",
+      "start_time": "2026-10-21T18:00:00",
+      "end_time": "2026-10-21T19:00:00",
+      "description": "A casual event to meet fellow members, network, and enjoy some refreshments."
+    },
+    {
+      "club_id": 35,
+      "title": "Marathi Mitra Mandal: Study Jam",
+      "start_time": "2026-09-04T15:00:00",
+      "end_time": "2026-09-04T16:00:00",
+      "description": "A focused session to work on academic or professional goals in a supportive group environment."
+    },
+    {
+      "club_id": 36,
+      "title": "Muslim Student Association: Project Showcase",
+      "start_time": "2026-11-02T15:00:00",
+      "end_time": "2026-11-02T17:00:00",
+      "description": "Members present their latest work, findings, or creations to the group for feedback and celebration."
+    },
+    {
+      "club_id": 37,
+      "title": "Real Estate Club at UTD: Introductory Workshop",
+      "start_time": "2026-09-01T15:00:00",
+      "end_time": "2026-09-01T18:00:00",
+      "description": "A hands-on session for beginners to learn the core skills and tools relevant to our mission."
+    },
+    {
+      "club_id": 38,
+      "title": "Seirruf at UTD: Project Showcase",
+      "start_time": "2026-10-18T13:00:00",
+      "end_time": "2026-10-18T16:00:00",
+      "description": "Members present their latest work, findings, or creations to the group for feedback and celebration."
+    },
+    {
+      "club_id": 38,
+      "title": "Seirruf at UTD: General Body Meeting",
+      "start_time": "2026-10-02T11:00:00",
+      "end_time": "2026-10-02T14:00:00",
+      "description": "Our monthly gathering to discuss updates, member feedback, and upcoming plans for the semester."
+    },
+    {
+      "club_id": 39,
+      "title": "Settlers of Catan Club at The University of Texas at Dallas: Career Development Workshop",
+      "start_time": "2026-09-23T10:00:00",
+      "end_time": "2026-09-23T13:00:00",
+      "description": "Practical advice on resumes, interviewing, and networking within our specific field."
+    },
+    {
+      "club_id": 39,
+      "title": "Settlers of Catan Club at The University of Texas at Dallas: End of Month Celebration",
+      "start_time": "2026-09-11T12:00:00",
+      "end_time": "2026-09-11T15:00:00",
+      "description": "Wrapping up our monthly achievements with a fun social gathering and highlights."
+    },
+    {
+      "club_id": 39,
+      "title": "Settlers of Catan Club at The University of Texas at Dallas: Collaboration Session",
+      "start_time": "2026-09-26T15:00:00",
+      "end_time": "2026-09-26T18:00:00",
+      "description": "A dedicated block of time for members to work together on shared initiatives and brainstorm new ideas."
+    },
+    {
+      "club_id": 40,
+      "title": "Stop Pretending You Can't Dance: Social Mixer",
+      "start_time": "2026-09-23T14:00:00",
+      "end_time": "2026-09-23T17:00:00",
+      "description": "A casual event to meet fellow members, network, and enjoy some refreshments."
+    },
+    {
+      "club_id": 41,
+      "title": "Strings Attached: Introductory Workshop",
+      "start_time": "2026-09-19T10:00:00",
+      "end_time": "2026-09-19T11:00:00",
+      "description": "A hands-on session for beginners to learn the core skills and tools relevant to our mission."
+    },
+    {
+      "club_id": 41,
+      "title": "Strings Attached: Career Development Workshop",
+      "start_time": "2026-10-28T15:00:00",
+      "end_time": "2026-10-28T17:00:00",
+      "description": "Practical advice on resumes, interviewing, and networking within our specific field."
+    },
+    {
+      "club_id": 42,
+      "title": "Students Promoting Acts of Random Kindness (SPARK): Introductory Workshop",
+      "start_time": "2026-11-06T18:00:00",
+      "end_time": "2026-11-06T20:00:00",
+      "description": "A hands-on session for beginners to learn the core skills and tools relevant to our mission."
+    },
+    {
+      "club_id": 42,
+      "title": "Students Promoting Acts of Random Kindness (SPARK): General Body Meeting",
+      "start_time": "2026-09-22T19:00:00",
+      "end_time": "2026-09-22T21:00:00",
+      "description": "Our monthly gathering to discuss updates, member feedback, and upcoming plans for the semester."
+    },
+    {
+      "club_id": 43,
+      "title": "The Mercury: Career Development Workshop",
+      "start_time": "2026-09-14T16:00:00",
+      "end_time": "2026-09-14T18:00:00",
+      "description": "Practical advice on resumes, interviewing, and networking within our specific field."
+    },
+    {
+      "club_id": 43,
+      "title": "The Mercury: End of Month Celebration",
+      "start_time": "2026-09-15T11:00:00",
+      "end_time": "2026-09-15T14:00:00",
+      "description": "Wrapping up our monthly achievements with a fun social gathering and highlights."
+    },
+    {
+      "club_id": 44,
+      "title": "The Retrograde: Project Showcase",
+      "start_time": "2026-09-05T18:00:00",
+      "end_time": "2026-09-05T20:00:00",
+      "description": "Members present their latest work, findings, or creations to the group for feedback and celebration."
+    },
+    {
+      "club_id": 45,
+      "title": "The Riichi Mahjong Club: Career Development Workshop",
+      "start_time": "2026-09-12T19:00:00",
+      "end_time": "2026-09-12T22:00:00",
+      "description": "Practical advice on resumes, interviewing, and networking within our specific field."
+    },
+    {
+      "club_id": 45,
+      "title": "The Riichi Mahjong Club: Study Jam",
+      "start_time": "2026-10-06T10:00:00",
+      "end_time": "2026-10-06T13:00:00",
+      "description": "A focused session to work on academic or professional goals in a supportive group environment."
+    },
+    {
+      "club_id": 46,
+      "title": "UTD Giving heARTS: Study Jam",
+      "start_time": "2026-09-07T11:00:00",
+      "end_time": "2026-09-07T13:00:00",
+      "description": "A focused session to work on academic or professional goals in a supportive group environment."
+    },
+    {
+      "club_id": 47,
+      "title": "UTDesign Makerspace: Introductory Workshop",
+      "start_time": "2026-10-02T18:00:00",
+      "end_time": "2026-10-02T20:00:00",
+      "description": "A hands-on session for beginners to learn the core skills and tools relevant to our mission."
+    },
+    {
+      "club_id": 48,
+      "title": "Unicycle Club: Career Development Workshop",
+      "start_time": "2026-11-05T11:00:00",
+      "end_time": "2026-11-05T12:00:00",
+      "description": "Practical advice on resumes, interviewing, and networking within our specific field."
+    },
+    {
+      "club_id": 48,
+      "title": "Unicycle Club: Guest Speaker Panel",
+      "start_time": "2026-11-25T11:00:00",
+      "end_time": "2026-11-25T14:00:00",
+      "description": "An insightful discussion featuring industry professionals and experts sharing their experiences."
+    },
+    {
+      "club_id": 48,
+      "title": "Unicycle Club: General Body Meeting",
+      "start_time": "2026-11-29T13:00:00",
+      "end_time": "2026-11-29T16:00:00",
+      "description": "Our monthly gathering to discuss updates, member feedback, and upcoming plans for the semester."
+    },
+    {
+      "club_id": 49,
+      "title": "Volunteer Proofreaders for Project Gutenberg: Study Jam",
+      "start_time": "2026-10-11T13:00:00",
+      "end_time": "2026-10-11T14:00:00",
+      "description": "A focused session to work on academic or professional goals in a supportive group environment."
+    },
+    {
+      "club_id": 49,
+      "title": "Volunteer Proofreaders for Project Gutenberg: Project Showcase",
+      "start_time": "2026-10-31T18:00:00",
+      "end_time": "2026-10-31T21:00:00",
+      "description": "Members present their latest work, findings, or creations to the group for feedback and celebration."
+    },
+    {
+      "club_id": 49,
+      "title": "Volunteer Proofreaders for Project Gutenberg: Introductory Workshop",
+      "start_time": "2026-09-13T12:00:00",
+      "end_time": "2026-09-13T13:00:00",
+      "description": "A hands-on session for beginners to learn the core skills and tools relevant to our mission."
+    },
+    {
+      "club_id": 50,
+      "title": "180 Degrees Consulting: Guest Speaker Panel",
+      "start_time": "2026-09-26T10:00:00",
+      "end_time": "2026-09-26T13:00:00",
+      "description": "An insightful discussion featuring industry professionals and experts sharing their experiences."
+    },
+    {
+      "club_id": 51,
+      "title": "Active Minds UTD: Guest Speaker Panel",
+      "start_time": "2026-11-30T13:00:00",
+      "end_time": "2026-11-30T14:00:00",
+      "description": "An insightful discussion featuring industry professionals and experts sharing their experiences."
+    },
+    {
+      "club_id": 51,
+      "title": "Active Minds UTD: General Body Meeting",
+      "start_time": "2026-10-24T14:00:00",
+      "end_time": "2026-10-24T16:00:00",
+      "description": "Our monthly gathering to discuss updates, member feedback, and upcoming plans for the semester."
+    },
+    {
+      "club_id": 51,
+      "title": "Active Minds UTD: Introductory Workshop",
+      "start_time": "2026-12-01T13:00:00",
+      "end_time": "2026-12-01T15:00:00",
+      "description": "A hands-on session for beginners to learn the core skills and tools relevant to our mission."
+    },
+    {
+      "club_id": 52,
+      "title": "Allies to Advocates: Social Mixer",
+      "start_time": "2026-09-19T14:00:00",
+      "end_time": "2026-09-19T17:00:00",
+      "description": "A casual event to meet fellow members, network, and enjoy some refreshments."
+    },
+    {
+      "club_id": 52,
+      "title": "Allies to Advocates: Project Showcase",
+      "start_time": "2026-10-16T18:00:00",
+      "end_time": "2026-10-16T21:00:00",
+      "description": "Members present their latest work, findings, or creations to the group for feedback and celebration."
+    },
+    {
+      "club_id": 53,
+      "title": "American Institute of Graphic Arts (AIGA @UTD): Social Mixer",
+      "start_time": "2026-11-18T15:00:00",
+      "end_time": "2026-11-18T18:00:00",
+      "description": "A casual event to meet fellow members, network, and enjoy some refreshments."
+    },
+    {
+      "club_id": 54,
+      "title": "American Medical Women's Association at UT Dallas: Project Showcase",
+      "start_time": "2026-11-29T14:00:00",
+      "end_time": "2026-11-29T16:00:00",
+      "description": "Members present their latest work, findings, or creations to the group for feedback and celebration."
+    },
+    {
+      "club_id": 55,
+      "title": "Anim3: Collaboration Session",
+      "start_time": "2026-10-16T19:00:00",
+      "end_time": "2026-10-16T20:00:00",
+      "description": "A dedicated block of time for members to work together on shared initiatives and brainstorm new ideas."
+    },
+    {
+      "club_id": 55,
+      "title": "Anim3: Introductory Workshop",
+      "start_time": "2026-10-07T13:00:00",
+      "end_time": "2026-10-07T16:00:00",
+      "description": "A hands-on session for beginners to learn the core skills and tools relevant to our mission."
+    },
+    {
+      "club_id": 55,
+      "title": "Anim3: General Body Meeting",
+      "start_time": "2026-10-19T14:00:00",
+      "end_time": "2026-10-19T16:00:00",
+      "description": "Our monthly gathering to discuss updates, member feedback, and upcoming plans for the semester."
+    },
+    {
+      "club_id": 56,
+      "title": "Association for Computing Machinery: Study Jam",
+      "start_time": "2026-11-18T13:00:00",
+      "end_time": "2026-11-18T16:00:00",
+      "description": "A focused session to work on academic or professional goals in a supportive group environment."
+    },
+    {
+      "club_id": 56,
+      "title": "Association for Computing Machinery: General Body Meeting",
+      "start_time": "2026-09-16T12:00:00",
+      "end_time": "2026-09-16T15:00:00",
+      "description": "Our monthly gathering to discuss updates, member feedback, and upcoming plans for the semester."
+    },
+    {
+      "club_id": 56,
+      "title": "Association for Computing Machinery: Guest Speaker Panel",
+      "start_time": "2026-10-28T15:00:00",
+      "end_time": "2026-10-28T17:00:00",
+      "description": "An insightful discussion featuring industry professionals and experts sharing their experiences."
+    },
+    {
+      "club_id": 57,
+      "title": "Autoimmune Awareness Organization: Study Jam",
+      "start_time": "2026-10-06T19:00:00",
+      "end_time": "2026-10-06T21:00:00",
+      "description": "A focused session to work on academic or professional goals in a supportive group environment."
+    },
+    {
+      "club_id": 57,
+      "title": "Autoimmune Awareness Organization: General Body Meeting",
+      "start_time": "2026-10-10T12:00:00",
+      "end_time": "2026-10-10T14:00:00",
+      "description": "Our monthly gathering to discuss updates, member feedback, and upcoming plans for the semester."
+    },
+    {
+      "club_id": 57,
+      "title": "Autoimmune Awareness Organization: End of Month Celebration",
+      "start_time": "2026-09-10T13:00:00",
+      "end_time": "2026-09-10T16:00:00",
+      "description": "Wrapping up our monthly achievements with a fun social gathering and highlights."
+    },
+    {
+      "club_id": 58,
+      "title": "Best Buddies UTD: Introductory Workshop",
+      "start_time": "2026-11-03T11:00:00",
+      "end_time": "2026-11-03T12:00:00",
+      "description": "A hands-on session for beginners to learn the core skills and tools relevant to our mission."
+    },
+    {
+      "club_id": 59,
+      "title": "BiotechUTD: Project Showcase",
+      "start_time": "2026-09-11T18:00:00",
+      "end_time": "2026-09-11T20:00:00",
+      "description": "Members present their latest work, findings, or creations to the group for feedback and celebration."
+    },
+    {
+      "club_id": 59,
+      "title": "BiotechUTD: Social Mixer",
+      "start_time": "2026-10-30T16:00:00",
+      "end_time": "2026-10-30T18:00:00",
+      "description": "A casual event to meet fellow members, network, and enjoy some refreshments."
+    },
+    {
+      "club_id": 60,
+      "title": "Chinese Dancing Crew: Project Showcase",
+      "start_time": "2026-10-29T10:00:00",
+      "end_time": "2026-10-29T11:00:00",
+      "description": "Members present their latest work, findings, or creations to the group for feedback and celebration."
+    },
+    {
+      "club_id": 61,
+      "title": "Club Improv: Social Mixer",
+      "start_time": "2026-09-10T18:00:00",
+      "end_time": "2026-09-10T19:00:00",
+      "description": "A casual event to meet fellow members, network, and enjoy some refreshments."
+    },
+    {
+      "club_id": 62,
+      "title": "College Democrats at UTD: Guest Speaker Panel",
+      "start_time": "2026-10-08T14:00:00",
+      "end_time": "2026-10-08T15:00:00",
+      "description": "An insightful discussion featuring industry professionals and experts sharing their experiences."
+    },
+    {
+      "club_id": 62,
+      "title": "College Democrats at UTD: Project Showcase",
+      "start_time": "2026-10-23T15:00:00",
+      "end_time": "2026-10-23T16:00:00",
+      "description": "Members present their latest work, findings, or creations to the group for feedback and celebration."
+    },
+    {
+      "club_id": 62,
+      "title": "College Democrats at UTD: Introductory Workshop",
+      "start_time": "2026-10-16T19:00:00",
+      "end_time": "2026-10-16T20:00:00",
+      "description": "A hands-on session for beginners to learn the core skills and tools relevant to our mission."
+    },
+    {
+      "club_id": 63,
+      "title": "College Life: Collaboration Session",
+      "start_time": "2026-09-07T13:00:00",
+      "end_time": "2026-09-07T14:00:00",
+      "description": "A dedicated block of time for members to work together on shared initiatives and brainstorm new ideas."
+    },
+    {
+      "club_id": 64,
+      "title": "Comet Golf: Study Jam",
+      "start_time": "2026-11-20T16:00:00",
+      "end_time": "2026-11-20T19:00:00",
+      "description": "A focused session to work on academic or professional goals in a supportive group environment."
+    },
+    {
+      "club_id": 64,
+      "title": "Comet Golf: Collaboration Session",
+      "start_time": "2026-11-25T15:00:00",
+      "end_time": "2026-11-25T16:00:00",
+      "description": "A dedicated block of time for members to work together on shared initiatives and brainstorm new ideas."
+    },
+    {
+      "club_id": 65,
+      "title": "Comet Solar Racing: Study Jam",
+      "start_time": "2026-10-25T12:00:00",
+      "end_time": "2026-10-25T13:00:00",
+      "description": "A focused session to work on academic or professional goals in a supportive group environment."
+    },
+    {
+      "club_id": 65,
+      "title": "Comet Solar Racing: End of Month Celebration",
+      "start_time": "2026-11-30T14:00:00",
+      "end_time": "2026-11-30T15:00:00",
+      "description": "Wrapping up our monthly achievements with a fun social gathering and highlights."
+    },
+    {
+      "club_id": 66,
+      "title": "DECA: Study Jam",
+      "start_time": "2026-11-20T10:00:00",
+      "end_time": "2026-11-20T13:00:00",
+      "description": "A focused session to work on academic or professional goals in a supportive group environment."
+    },
+    {
+      "club_id": 66,
+      "title": "DECA: Career Development Workshop",
+      "start_time": "2026-09-03T15:00:00",
+      "end_time": "2026-09-03T17:00:00",
+      "description": "Practical advice on resumes, interviewing, and networking within our specific field."
+    },
+    {
+      "club_id": 67,
+      "title": "Delta Epsilon Psi: Introductory Workshop",
+      "start_time": "2026-11-09T16:00:00",
+      "end_time": "2026-11-09T17:00:00",
+      "description": "A hands-on session for beginners to learn the core skills and tools relevant to our mission."
+    },
+    {
+      "club_id": 68,
+      "title": "Delta Kappa Delta Sorority: Study Jam",
+      "start_time": "2026-12-01T19:00:00",
+      "end_time": "2026-12-01T22:00:00",
+      "description": "A focused session to work on academic or professional goals in a supportive group environment."
+    },
+    {
+      "club_id": 68,
+      "title": "Delta Kappa Delta Sorority: Introductory Workshop",
+      "start_time": "2026-11-19T19:00:00",
+      "end_time": "2026-11-19T20:00:00",
+      "description": "A hands-on session for beginners to learn the core skills and tools relevant to our mission."
+    },
+    {
+      "club_id": 68,
+      "title": "Delta Kappa Delta Sorority: Collaboration Session",
+      "start_time": "2026-10-16T11:00:00",
+      "end_time": "2026-10-16T14:00:00",
+      "description": "A dedicated block of time for members to work together on shared initiatives and brainstorm new ideas."
+    },
+    {
+      "club_id": 69,
+      "title": "Delta Sigma Theta Sorority, Inc.: Social Mixer",
+      "start_time": "2026-11-18T12:00:00",
+      "end_time": "2026-11-18T15:00:00",
+      "description": "A casual event to meet fellow members, network, and enjoy some refreshments."
+    },
+    {
+      "club_id": 69,
+      "title": "Delta Sigma Theta Sorority, Inc.: Collaboration Session",
+      "start_time": "2026-09-06T13:00:00",
+      "end_time": "2026-09-06T16:00:00",
+      "description": "A dedicated block of time for members to work together on shared initiatives and brainstorm new ideas."
+    },
+    {
+      "club_id": 70,
+      "title": "Design Society Student Chapter: Social Mixer",
+      "start_time": "2026-11-24T11:00:00",
+      "end_time": "2026-11-24T14:00:00",
+      "description": "A casual event to meet fellow members, network, and enjoy some refreshments."
+    },
+    {
+      "club_id": 70,
+      "title": "Design Society Student Chapter: Introductory Workshop",
+      "start_time": "2026-11-15T13:00:00",
+      "end_time": "2026-11-15T14:00:00",
+      "description": "A hands-on session for beginners to learn the core skills and tools relevant to our mission."
+    },
+    {
+      "club_id": 71,
+      "title": "Future Academic Mentorship: Collaboration Session",
+      "start_time": "2026-11-13T14:00:00",
+      "end_time": "2026-11-13T17:00:00",
+      "description": "A dedicated block of time for members to work together on shared initiatives and brainstorm new ideas."
+    },
+    {
+      "club_id": 71,
+      "title": "Future Academic Mentorship: Project Showcase",
+      "start_time": "2026-09-23T16:00:00",
+      "end_time": "2026-09-23T17:00:00",
+      "description": "Members present their latest work, findings, or creations to the group for feedback and celebration."
+    },
+    {
+      "club_id": 72,
+      "title": "Hearts for the Homeless @ UTD: Career Development Workshop",
+      "start_time": "2026-10-31T10:00:00",
+      "end_time": "2026-10-31T12:00:00",
+      "description": "Practical advice on resumes, interviewing, and networking within our specific field."
+    },
+    {
+      "club_id": 72,
+      "title": "Hearts for the Homeless @ UTD: General Body Meeting",
+      "start_time": "2026-11-27T10:00:00",
+      "end_time": "2026-11-27T12:00:00",
+      "description": "Our monthly gathering to discuss updates, member feedback, and upcoming plans for the semester."
+    },
+    {
+      "club_id": 73,
+      "title": "International Christian Fellowship (ICF): Social Mixer",
+      "start_time": "2026-11-18T12:00:00",
+      "end_time": "2026-11-18T15:00:00",
+      "description": "A casual event to meet fellow members, network, and enjoy some refreshments."
+    },
+    {
+      "club_id": 73,
+      "title": "International Christian Fellowship (ICF): Project Showcase",
+      "start_time": "2026-11-02T15:00:00",
+      "end_time": "2026-11-02T16:00:00",
+      "description": "Members present their latest work, findings, or creations to the group for feedback and celebration."
+    },
+    {
+      "club_id": 73,
+      "title": "International Christian Fellowship (ICF): Collaboration Session",
+      "start_time": "2026-11-01T10:00:00",
+      "end_time": "2026-11-01T12:00:00",
+      "description": "A dedicated block of time for members to work together on shared initiatives and brainstorm new ideas."
+    },
+    {
+      "club_id": 74,
+      "title": "Iranian Student Community: Introductory Workshop",
+      "start_time": "2026-10-23T17:00:00",
+      "end_time": "2026-10-23T18:00:00",
+      "description": "A hands-on session for beginners to learn the core skills and tools relevant to our mission."
+    },
+    {
+      "club_id": 74,
+      "title": "Iranian Student Community: Study Jam",
+      "start_time": "2026-10-29T11:00:00",
+      "end_time": "2026-10-29T12:00:00",
+      "description": "A focused session to work on academic or professional goals in a supportive group environment."
+    },
+    {
+      "club_id": 75,
+      "title": "Kannada Sangha @ UTD: Study Jam",
+      "start_time": "2026-11-21T17:00:00",
+      "end_time": "2026-11-21T18:00:00",
+      "description": "A focused session to work on academic or professional goals in a supportive group environment."
+    },
+    {
+      "club_id": 75,
+      "title": "Kannada Sangha @ UTD: Social Mixer",
+      "start_time": "2026-09-28T17:00:00",
+      "end_time": "2026-09-28T19:00:00",
+      "description": "A casual event to meet fellow members, network, and enjoy some refreshments."
+    },
+    {
+      "club_id": 75,
+      "title": "Kannada Sangha @ UTD: Project Showcase",
+      "start_time": "2026-10-19T18:00:00",
+      "end_time": "2026-10-19T20:00:00",
+      "description": "Members present their latest work, findings, or creations to the group for feedback and celebration."
+    }
+  ]
+}

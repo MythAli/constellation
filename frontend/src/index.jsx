@@ -24,6 +24,7 @@ import AddEvent, { action as addEventAction } from "./routes/AddEvent";
 import MatchingEvents, {
   loader as matchingEventsLoader,
 } from "./routes/MatchingEvents";
+import StartUpLoader from "./components/StartUpLoader";
 import { LoadingProvider } from "./context/LoadingContext";
 
 // CSS IMPORTS
@@ -35,6 +36,7 @@ const router = createBrowserRouter([
     path: "/", // Setting the RootHeader component as the root page for all pages
     element: <RootHeader />,
     loader: rootHeaderLoader,
+    HydrateFallback: StartUpLoader, // Shows until the first page is loaded
     children: [
       {
         index: true, // path: "/",

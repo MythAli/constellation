@@ -15,8 +15,9 @@ const errorHandler = require("../../helpers/errorHandler.js"); // For handling r
 // MAIN HANDLER
 const loginHandler = async (req, res) => {
   // Extracting request data
-  let { email = "", password = "", type = null } = req.body;
-  email = email?.toLowerCase();
+  const { type = null } = req.body;
+  const email = String(req.body.email || "").toLowerCase();
+  const password = String(req.body.password || "");
   const userType = type === 1 ? UserType.STUDENT : UserType.CLUB; // Find user type
   const tableName =
     userType === UserType.STUDENT ? "student_users" : "club_users"; // Set table name to access
@@ -24,7 +25,7 @@ const loginHandler = async (req, res) => {
 
   try {
     // Validate request data
-    const errors = validateRequestData(req.body);
+    const errors = validateRequestData({ email, password });
 
     if (errors.length) {
       const validationError = new Error(

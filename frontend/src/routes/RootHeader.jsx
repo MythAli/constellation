@@ -19,6 +19,7 @@ import { useLoading } from "../context/LoadingContext";
 
 // HELPERS IMPORTS
 import api, { injectLoader } from "../utils/api";
+import { IS_DEMO } from "../utils/config";
 
 // CSS IMPORTS
 import classes from "./RootHeader.module.css";
@@ -66,6 +67,15 @@ const RootHeader = () => {
         </div>
 
         <Outlet />
+
+        {/* Let visitors of the hosted demo know that the data is not real */}
+        {IS_DEMO && (
+          <p className={classes.demo_note}>
+            This is a student project with sample data, not an official UTD
+            website. Officers, events, and contact emails are made up. New
+            accounts and changes are deleted daily.
+          </p>
+        )}
       </div>
     </Fragment>
   );

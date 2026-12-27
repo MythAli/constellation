@@ -20,6 +20,14 @@ Follow these steps to install Node.js
 6. Run `node -v`, you should see v##.##.# depending on your version.
 7. Run `npm -v`, you should see v##.##.# depending on your version.
 
+## Database Setup
+
+1. Create an empty PostgreSQL database, and fill in `DB_CONFIG` in `backend/.env` with its connection settings.
+2. Navigate to the "backend" folder in your terminal, and run `npm install`.
+3. Run `npm run setup-db`. This creates the tables and loads the sample data. If you run it again later, it deletes everything in the tables first.
+
+The sample data uses the names of real UTD clubs, but the students, officers, events, and contact emails are made up.
+
 ## RUNNING APPLICATION:
 
 ### The main method for running this application is using the two executable files depending on your operating system:
@@ -67,6 +75,10 @@ Follow these steps to install Node.js
             - the.dialogue.society@utdallas.edu
             - comets.ai.research..cair.@utdallas.edu
             - artificial.intelligence.society@utdallas.edu
+
+## Hosting
+
+The `render.yaml` file has the settings for hosting the frontend and backend on Render. The secrets are entered in Render's website, and are never stored in this repository. When hosted, the backend uses `DEMO_MODE=true`, which replaces everything in the database with the sample data once a day.
 
 ## Files For FRONTEND
 
@@ -122,6 +134,8 @@ Follow these steps to install Node.js
 
     - Event.jsx: A component that provides a small rectangular shaped box showing basic event data. It is used in places were lists of events need to be displayed.
 
+    - StartUpLoader.jsx: A component that shows while the website loads for the first time, since the hosted backend can take a minute to wake up.
+
     - GlobalLoader.jsx: A component that provides a popup loader spinner, and sits at the top of all pages (At the root). This components appears during a api request to the backend, and disappears when the api request is done.
 
     - Modal.jsx: A reusable pop-up window used for forms or detailed alerts.
@@ -137,6 +151,8 @@ Follow these steps to install Node.js
     - api.js: A helper file dedicated to handling private requests and communication between the frontend and backend API.
 
     - publiApi.js: A helper file dedicated to handling public requests and communication between the frontend and backend API.
+
+    - config.js: The backend's URL. To use a different backend, copy "frontend/.env.example" to "frontend/.env.local" and change the URL inside of it.
 
     - helpers.js: Contains reusable JavaScript utility functions that are shared across different components.
 
@@ -161,6 +177,14 @@ Follow these steps to install Node.js
 **Database Configuration (Path: /db)**
 
     - main.js: Contains the core database connection logic (e.g., establishing the connection pool) and helper functions for executing queries.
+
+    - setup/tables.sql: The SQL that creates the tables.
+
+    - setup/sampleData.json: The sample clubs, tags, events, and students.
+
+    - setup/loadSampleData.js: Fills the tables with the sample data, and moves the event dates so they are always upcoming.
+
+    - setup/setupDB.js: Runs when using `npm run setup-db`.
 
 **Public Data Routes (Path: /clubsRoutes)**
 
@@ -210,6 +234,8 @@ Follow these steps to install Node.js
 
     - authenticateToken.js: Security middleware that checks incoming requests for a valid JWT token before allowing access to private routes.
 
+    - rateLimits.js: Limits how many requests a visitor can send when the application is hosted.
+
     - cloudinaryConfig.js: Configuration and upload middleware for Cloudinary, used to handle image uploads (club logos).
 
 **Utility Functions (Path: /helpers)**
@@ -220,7 +246,7 @@ Follow these steps to install Node.js
 
 **Testing Routes (Path: /testRoutes)**
 
-> > Specialized routes strictly used during testing (like for Cypress E2E tests) to manipulate the database state. These are typically disabled in production.
+> > Specialized routes strictly used during testing (like for Cypress E2E tests) to manipulate the database state. These only exist when NODE_ENV is "development".
 
     - cleanupTestAccounts.js: An endpoint triggered by tests to delete mock users, clubs, or events to reset the database to a clean state.
 
