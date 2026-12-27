@@ -2,6 +2,20 @@
 
 This project is a full-stack web application designed for the UTD community. It allows students to discover clubs and events while providing club admins with the necessary tools to create and manage their club organizations.
 
+**Live website:** https://constellation-utd.onrender.com (The server goes to sleep when nobody is using it, so the first load can take about a minute.)
+
+## Quick Start (Frontend Only)
+
+The frontend uses the hosted backend by default, so you don't need a database or a `.env` file:
+
+1. Install Node.js (See the steps below).
+2. Navigate to the "frontend" folder in your terminal, and run `npm install`.
+3. Run `npm start`, and the website opens at "http://localhost:3000".
+
+You can log in with the accounts listed under [Usage](#usage). The hosted database only has sample data, and is reset about once a day.
+
+The rest of the setup below is only needed if you want to run your own backend and database.
+
 ## Prerequisites
 
 To run this project locally, you must have the following installed:
@@ -25,6 +39,7 @@ Follow these steps to install Node.js
 1. Create an empty PostgreSQL database, and fill in `DB_CONFIG` in `backend/.env` with its connection settings.
 2. Navigate to the "backend" folder in your terminal, and run `npm install`.
 3. Run `npm run setup-db`. This creates the tables and loads the sample data. If you run it again later, it deletes everything in the tables first.
+4. Copy `frontend/.env.example` to `frontend/.env.local`, so the frontend uses your backend instead of the hosted one.
 
 The sample data uses the names of real UTD clubs, but the students, officers, events, and contact emails are made up.
 
